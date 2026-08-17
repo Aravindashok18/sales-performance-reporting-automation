@@ -1,0 +1,2341 @@
+region,product_line,week_ending,target_revenue
+North,Electronics,2025-01-06,185000.0
+North,Electronics,2025-01-13,185700.0
+North,Electronics,2025-01-20,186500.0
+North,Electronics,2025-01-27,187200.0
+North,Electronics,2025-02-03,188000.0
+North,Electronics,2025-02-10,188700.0
+North,Electronics,2025-02-17,189400.0
+North,Electronics,2025-02-24,190200.0
+North,Electronics,2025-03-03,190900.0
+North,Electronics,2025-03-10,191700.0
+North,Electronics,2025-03-17,192400.0
+North,Electronics,2025-03-24,193100.0
+North,Electronics,2025-03-31,193900.0
+North,Electronics,2025-04-07,194600.0
+North,Electronics,2025-04-14,195400.0
+North,Electronics,2025-04-21,196100.0
+North,Electronics,2025-04-28,196800.0
+North,Electronics,2025-05-05,197600.0
+North,Electronics,2025-05-12,198300.0
+North,Electronics,2025-05-19,199100.0
+North,Electronics,2025-05-26,199800.0
+North,Electronics,2025-06-02,200500.0
+North,Electronics,2025-06-09,201300.0
+North,Electronics,2025-06-16,202000.0
+North,Electronics,2025-06-23,202800.0
+North,Electronics,2025-06-30,203500.0
+North,Electronics,2025-07-07,204200.0
+North,Electronics,2025-07-14,205000.0
+North,Electronics,2025-07-21,205700.0
+North,Electronics,2025-07-28,206500.0
+North,Electronics,2025-08-04,207200.0
+North,Electronics,2025-08-11,207900.0
+North,Electronics,2025-08-18,208700.0
+North,Electronics,2025-08-25,209400.0
+North,Electronics,2025-09-01,210200.0
+North,Electronics,2025-09-08,210900.0
+North,Electronics,2025-09-15,211600.0
+North,Electronics,2025-09-22,212400.0
+North,Electronics,2025-09-29,213100.0
+North,Electronics,2025-10-06,213900.0
+North,Electronics,2025-10-13,214600.0
+North,Electronics,2025-10-20,215300.0
+North,Electronics,2025-10-27,216100.0
+North,Electronics,2025-11-03,216800.0
+North,Electronics,2025-11-10,217600.0
+North,Electronics,2025-11-17,218300.0
+North,Electronics,2025-11-24,219000.0
+North,Electronics,2025-12-01,219800.0
+North,Electronics,2025-12-08,297700.0
+North,Electronics,2025-12-15,298700.0
+North,Electronics,2025-12-22,299700.0
+North,Electronics,2025-12-29,300700.0
+North,Home & Kitchen,2025-01-06,96000.0
+North,Home & Kitchen,2025-01-13,96400.0
+North,Home & Kitchen,2025-01-20,96800.0
+North,Home & Kitchen,2025-01-27,97200.0
+North,Home & Kitchen,2025-02-03,97500.0
+North,Home & Kitchen,2025-02-10,97900.0
+North,Home & Kitchen,2025-02-17,98300.0
+North,Home & Kitchen,2025-02-24,98700.0
+North,Home & Kitchen,2025-03-03,99100.0
+North,Home & Kitchen,2025-03-10,99500.0
+North,Home & Kitchen,2025-03-17,99800.0
+North,Home & Kitchen,2025-03-24,100200.0
+North,Home & Kitchen,2025-03-31,100600.0
+North,Home & Kitchen,2025-04-07,101000.0
+North,Home & Kitchen,2025-04-14,101400.0
+North,Home & Kitchen,2025-04-21,101800.0
+North,Home & Kitchen,2025-04-28,102100.0
+North,Home & Kitchen,2025-05-05,102500.0
+North,Home & Kitchen,2025-05-12,102900.0
+North,Home & Kitchen,2025-05-19,103300.0
+North,Home & Kitchen,2025-05-26,103700.0
+North,Home & Kitchen,2025-06-02,104100.0
+North,Home & Kitchen,2025-06-09,104400.0
+North,Home & Kitchen,2025-06-16,104800.0
+North,Home & Kitchen,2025-06-23,105200.0
+North,Home & Kitchen,2025-06-30,105600.0
+North,Home & Kitchen,2025-07-07,106000.0
+North,Home & Kitchen,2025-07-14,106400.0
+North,Home & Kitchen,2025-07-21,106800.0
+North,Home & Kitchen,2025-07-28,107100.0
+North,Home & Kitchen,2025-08-04,107500.0
+North,Home & Kitchen,2025-08-11,107900.0
+North,Home & Kitchen,2025-08-18,108300.0
+North,Home & Kitchen,2025-08-25,108700.0
+North,Home & Kitchen,2025-09-01,109100.0
+North,Home & Kitchen,2025-09-08,109400.0
+North,Home & Kitchen,2025-09-15,109800.0
+North,Home & Kitchen,2025-09-22,110200.0
+North,Home & Kitchen,2025-09-29,110600.0
+North,Home & Kitchen,2025-10-06,111000.0
+North,Home & Kitchen,2025-10-13,111400.0
+North,Home & Kitchen,2025-10-20,111700.0
+North,Home & Kitchen,2025-10-27,112100.0
+North,Home & Kitchen,2025-11-03,112500.0
+North,Home & Kitchen,2025-11-10,112900.0
+North,Home & Kitchen,2025-11-17,113300.0
+North,Home & Kitchen,2025-11-24,113700.0
+North,Home & Kitchen,2025-12-01,114000.0
+North,Home & Kitchen,2025-12-08,154500.0
+North,Home & Kitchen,2025-12-15,155000.0
+North,Home & Kitchen,2025-12-22,155500.0
+North,Home & Kitchen,2025-12-29,156000.0
+North,Apparel,2025-01-06,74000.0
+North,Apparel,2025-01-13,74300.0
+North,Apparel,2025-01-20,74600.0
+North,Apparel,2025-01-27,74900.0
+North,Apparel,2025-02-03,75200.0
+North,Apparel,2025-02-10,75500.0
+North,Apparel,2025-02-17,75800.0
+North,Apparel,2025-02-24,76100.0
+North,Apparel,2025-03-03,76400.0
+North,Apparel,2025-03-10,76700.0
+North,Apparel,2025-03-17,77000.0
+North,Apparel,2025-03-24,77300.0
+North,Apparel,2025-03-31,77600.0
+North,Apparel,2025-04-07,77800.0
+North,Apparel,2025-04-14,78100.0
+North,Apparel,2025-04-21,78400.0
+North,Apparel,2025-04-28,78700.0
+North,Apparel,2025-05-05,79000.0
+North,Apparel,2025-05-12,79300.0
+North,Apparel,2025-05-19,79600.0
+North,Apparel,2025-05-26,79900.0
+North,Apparel,2025-06-02,80200.0
+North,Apparel,2025-06-09,80500.0
+North,Apparel,2025-06-16,80800.0
+North,Apparel,2025-06-23,81100.0
+North,Apparel,2025-06-30,81400.0
+North,Apparel,2025-07-07,81700.0
+North,Apparel,2025-07-14,82000.0
+North,Apparel,2025-07-21,82300.0
+North,Apparel,2025-07-28,82600.0
+North,Apparel,2025-08-04,82900.0
+North,Apparel,2025-08-11,83200.0
+North,Apparel,2025-08-18,83500.0
+North,Apparel,2025-08-25,83800.0
+North,Apparel,2025-09-01,84100.0
+North,Apparel,2025-09-08,84400.0
+North,Apparel,2025-09-15,84700.0
+North,Apparel,2025-09-22,85000.0
+North,Apparel,2025-09-29,85200.0
+North,Apparel,2025-10-06,85500.0
+North,Apparel,2025-10-13,85800.0
+North,Apparel,2025-10-20,86100.0
+North,Apparel,2025-10-27,86400.0
+North,Apparel,2025-11-03,86700.0
+North,Apparel,2025-11-10,87000.0
+North,Apparel,2025-11-17,87300.0
+North,Apparel,2025-11-24,87600.0
+North,Apparel,2025-12-01,87900.0
+North,Apparel,2025-12-08,119100.0
+North,Apparel,2025-12-15,119500.0
+North,Apparel,2025-12-22,119900.0
+North,Apparel,2025-12-29,120300.0
+North,Sports & Fitness,2025-01-06,61000.0
+North,Sports & Fitness,2025-01-13,61200.0
+North,Sports & Fitness,2025-01-20,61500.0
+North,Sports & Fitness,2025-01-27,61700.0
+North,Sports & Fitness,2025-02-03,62000.0
+North,Sports & Fitness,2025-02-10,62200.0
+North,Sports & Fitness,2025-02-17,62500.0
+North,Sports & Fitness,2025-02-24,62700.0
+North,Sports & Fitness,2025-03-03,63000.0
+North,Sports & Fitness,2025-03-10,63200.0
+North,Sports & Fitness,2025-03-17,63400.0
+North,Sports & Fitness,2025-03-24,63700.0
+North,Sports & Fitness,2025-03-31,63900.0
+North,Sports & Fitness,2025-04-07,64200.0
+North,Sports & Fitness,2025-04-14,64400.0
+North,Sports & Fitness,2025-04-21,64700.0
+North,Sports & Fitness,2025-04-28,64900.0
+North,Sports & Fitness,2025-05-05,65100.0
+North,Sports & Fitness,2025-05-12,65400.0
+North,Sports & Fitness,2025-05-19,65600.0
+North,Sports & Fitness,2025-05-26,65900.0
+North,Sports & Fitness,2025-06-02,66100.0
+North,Sports & Fitness,2025-06-09,66400.0
+North,Sports & Fitness,2025-06-16,66600.0
+North,Sports & Fitness,2025-06-23,66900.0
+North,Sports & Fitness,2025-06-30,67100.0
+North,Sports & Fitness,2025-07-07,67300.0
+North,Sports & Fitness,2025-07-14,67600.0
+North,Sports & Fitness,2025-07-21,67800.0
+North,Sports & Fitness,2025-07-28,68100.0
+North,Sports & Fitness,2025-08-04,68300.0
+North,Sports & Fitness,2025-08-11,68600.0
+North,Sports & Fitness,2025-08-18,68800.0
+North,Sports & Fitness,2025-08-25,69100.0
+North,Sports & Fitness,2025-09-01,69300.0
+North,Sports & Fitness,2025-09-08,69500.0
+North,Sports & Fitness,2025-09-15,69800.0
+North,Sports & Fitness,2025-09-22,70000.0
+North,Sports & Fitness,2025-09-29,70300.0
+North,Sports & Fitness,2025-10-06,70500.0
+North,Sports & Fitness,2025-10-13,70800.0
+North,Sports & Fitness,2025-10-20,71000.0
+North,Sports & Fitness,2025-10-27,71200.0
+North,Sports & Fitness,2025-11-03,71500.0
+North,Sports & Fitness,2025-11-10,71700.0
+North,Sports & Fitness,2025-11-17,72000.0
+North,Sports & Fitness,2025-11-24,72200.0
+North,Sports & Fitness,2025-12-01,72500.0
+North,Sports & Fitness,2025-12-08,98200.0
+North,Sports & Fitness,2025-12-15,98500.0
+North,Sports & Fitness,2025-12-22,98800.0
+North,Sports & Fitness,2025-12-29,99100.0
+North,Office Supplies,2025-01-06,42000.0
+North,Office Supplies,2025-01-13,42200.0
+North,Office Supplies,2025-01-20,42300.0
+North,Office Supplies,2025-01-27,42500.0
+North,Office Supplies,2025-02-03,42700.0
+North,Office Supplies,2025-02-10,42800.0
+North,Office Supplies,2025-02-17,43000.0
+North,Office Supplies,2025-02-24,43200.0
+North,Office Supplies,2025-03-03,43300.0
+North,Office Supplies,2025-03-10,43500.0
+North,Office Supplies,2025-03-17,43700.0
+North,Office Supplies,2025-03-24,43800.0
+North,Office Supplies,2025-03-31,44000.0
+North,Office Supplies,2025-04-07,44200.0
+North,Office Supplies,2025-04-14,44400.0
+North,Office Supplies,2025-04-21,44500.0
+North,Office Supplies,2025-04-28,44700.0
+North,Office Supplies,2025-05-05,44900.0
+North,Office Supplies,2025-05-12,45000.0
+North,Office Supplies,2025-05-19,45200.0
+North,Office Supplies,2025-05-26,45400.0
+North,Office Supplies,2025-06-02,45500.0
+North,Office Supplies,2025-06-09,45700.0
+North,Office Supplies,2025-06-16,45900.0
+North,Office Supplies,2025-06-23,46000.0
+North,Office Supplies,2025-06-30,46200.0
+North,Office Supplies,2025-07-07,46400.0
+North,Office Supplies,2025-07-14,46500.0
+North,Office Supplies,2025-07-21,46700.0
+North,Office Supplies,2025-07-28,46900.0
+North,Office Supplies,2025-08-04,47000.0
+North,Office Supplies,2025-08-11,47200.0
+North,Office Supplies,2025-08-18,47400.0
+North,Office Supplies,2025-08-25,47500.0
+North,Office Supplies,2025-09-01,47700.0
+North,Office Supplies,2025-09-08,47900.0
+North,Office Supplies,2025-09-15,48000.0
+North,Office Supplies,2025-09-22,48200.0
+North,Office Supplies,2025-09-29,48400.0
+North,Office Supplies,2025-10-06,48600.0
+North,Office Supplies,2025-10-13,48700.0
+North,Office Supplies,2025-10-20,48900.0
+North,Office Supplies,2025-10-27,49100.0
+North,Office Supplies,2025-11-03,49200.0
+North,Office Supplies,2025-11-10,49400.0
+North,Office Supplies,2025-11-17,49600.0
+North,Office Supplies,2025-11-24,49700.0
+North,Office Supplies,2025-12-01,49900.0
+North,Office Supplies,2025-12-08,67600.0
+North,Office Supplies,2025-12-15,67800.0
+North,Office Supplies,2025-12-22,68000.0
+North,Office Supplies,2025-12-29,68300.0
+South,Electronics,2025-01-06,185000.0
+South,Electronics,2025-01-13,185700.0
+South,Electronics,2025-01-20,186500.0
+South,Electronics,2025-01-27,187200.0
+South,Electronics,2025-02-03,188000.0
+South,Electronics,2025-02-10,188700.0
+South,Electronics,2025-02-17,189400.0
+South,Electronics,2025-02-24,190200.0
+South,Electronics,2025-03-03,190900.0
+South,Electronics,2025-03-10,191700.0
+South,Electronics,2025-03-17,192400.0
+South,Electronics,2025-03-24,193100.0
+South,Electronics,2025-03-31,193900.0
+South,Electronics,2025-04-07,194600.0
+South,Electronics,2025-04-14,195400.0
+South,Electronics,2025-04-21,196100.0
+South,Electronics,2025-04-28,196800.0
+South,Electronics,2025-05-05,197600.0
+South,Electronics,2025-05-12,198300.0
+South,Electronics,2025-05-19,199100.0
+South,Electronics,2025-05-26,199800.0
+South,Electronics,2025-06-02,200500.0
+South,Electronics,2025-06-09,201300.0
+South,Electronics,2025-06-16,202000.0
+South,Electronics,2025-06-23,202800.0
+South,Electronics,2025-06-30,203500.0
+South,Electronics,2025-07-07,204200.0
+South,Electronics,2025-07-14,205000.0
+South,Electronics,2025-07-21,205700.0
+South,Electronics,2025-07-28,206500.0
+South,Electronics,2025-08-04,207200.0
+South,Electronics,2025-08-11,207900.0
+South,Electronics,2025-08-18,208700.0
+South,Electronics,2025-08-25,209400.0
+South,Electronics,2025-09-01,210200.0
+South,Electronics,2025-09-08,210900.0
+South,Electronics,2025-09-15,211600.0
+South,Electronics,2025-09-22,212400.0
+South,Electronics,2025-09-29,213100.0
+South,Electronics,2025-10-06,213900.0
+South,Electronics,2025-10-13,214600.0
+South,Electronics,2025-10-20,215300.0
+South,Electronics,2025-10-27,216100.0
+South,Electronics,2025-11-03,216800.0
+South,Electronics,2025-11-10,217600.0
+South,Electronics,2025-11-17,218300.0
+South,Electronics,2025-11-24,219000.0
+South,Electronics,2025-12-01,219800.0
+South,Electronics,2025-12-08,297700.0
+South,Electronics,2025-12-15,298700.0
+South,Electronics,2025-12-22,299700.0
+South,Electronics,2025-12-29,300700.0
+South,Home & Kitchen,2025-01-06,96000.0
+South,Home & Kitchen,2025-01-13,96400.0
+South,Home & Kitchen,2025-01-20,96800.0
+South,Home & Kitchen,2025-01-27,97200.0
+South,Home & Kitchen,2025-02-03,97500.0
+South,Home & Kitchen,2025-02-10,97900.0
+South,Home & Kitchen,2025-02-17,98300.0
+South,Home & Kitchen,2025-02-24,98700.0
+South,Home & Kitchen,2025-03-03,99100.0
+South,Home & Kitchen,2025-03-10,99500.0
+South,Home & Kitchen,2025-03-17,99800.0
+South,Home & Kitchen,2025-03-24,100200.0
+South,Home & Kitchen,2025-03-31,100600.0
+South,Home & Kitchen,2025-04-07,101000.0
+South,Home & Kitchen,2025-04-14,101400.0
+South,Home & Kitchen,2025-04-21,101800.0
+South,Home & Kitchen,2025-04-28,102100.0
+South,Home & Kitchen,2025-05-05,102500.0
+South,Home & Kitchen,2025-05-12,102900.0
+South,Home & Kitchen,2025-05-19,103300.0
+South,Home & Kitchen,2025-05-26,103700.0
+South,Home & Kitchen,2025-06-02,104100.0
+South,Home & Kitchen,2025-06-09,104400.0
+South,Home & Kitchen,2025-06-16,104800.0
+South,Home & Kitchen,2025-06-23,105200.0
+South,Home & Kitchen,2025-06-30,105600.0
+South,Home & Kitchen,2025-07-07,106000.0
+South,Home & Kitchen,2025-07-14,106400.0
+South,Home & Kitchen,2025-07-21,106800.0
+South,Home & Kitchen,2025-07-28,107100.0
+South,Home & Kitchen,2025-08-04,107500.0
+South,Home & Kitchen,2025-08-11,107900.0
+South,Home & Kitchen,2025-08-18,108300.0
+South,Home & Kitchen,2025-08-25,108700.0
+South,Home & Kitchen,2025-09-01,109100.0
+South,Home & Kitchen,2025-09-08,109400.0
+South,Home & Kitchen,2025-09-15,109800.0
+South,Home & Kitchen,2025-09-22,110200.0
+South,Home & Kitchen,2025-09-29,110600.0
+South,Home & Kitchen,2025-10-06,111000.0
+South,Home & Kitchen,2025-10-13,111400.0
+South,Home & Kitchen,2025-10-20,111700.0
+South,Home & Kitchen,2025-10-27,112100.0
+South,Home & Kitchen,2025-11-03,112500.0
+South,Home & Kitchen,2025-11-10,112900.0
+South,Home & Kitchen,2025-11-17,113300.0
+South,Home & Kitchen,2025-11-24,113700.0
+South,Home & Kitchen,2025-12-01,114000.0
+South,Home & Kitchen,2025-12-08,154500.0
+South,Home & Kitchen,2025-12-15,155000.0
+South,Home & Kitchen,2025-12-22,155500.0
+South,Home & Kitchen,2025-12-29,156000.0
+South,Apparel,2025-01-06,74000.0
+South,Apparel,2025-01-13,74300.0
+South,Apparel,2025-01-20,74600.0
+South,Apparel,2025-01-27,74900.0
+South,Apparel,2025-02-03,75200.0
+South,Apparel,2025-02-10,75500.0
+South,Apparel,2025-02-17,75800.0
+South,Apparel,2025-02-24,76100.0
+South,Apparel,2025-03-03,76400.0
+South,Apparel,2025-03-10,76700.0
+South,Apparel,2025-03-17,77000.0
+South,Apparel,2025-03-24,77300.0
+South,Apparel,2025-03-31,77600.0
+South,Apparel,2025-04-07,77800.0
+South,Apparel,2025-04-14,78100.0
+South,Apparel,2025-04-21,78400.0
+South,Apparel,2025-04-28,78700.0
+South,Apparel,2025-05-05,79000.0
+South,Apparel,2025-05-12,79300.0
+South,Apparel,2025-05-19,79600.0
+South,Apparel,2025-05-26,79900.0
+South,Apparel,2025-06-02,80200.0
+South,Apparel,2025-06-09,80500.0
+South,Apparel,2025-06-16,80800.0
+South,Apparel,2025-06-23,81100.0
+South,Apparel,2025-06-30,81400.0
+South,Apparel,2025-07-07,81700.0
+South,Apparel,2025-07-14,82000.0
+South,Apparel,2025-07-21,82300.0
+South,Apparel,2025-07-28,82600.0
+South,Apparel,2025-08-04,82900.0
+South,Apparel,2025-08-11,83200.0
+South,Apparel,2025-08-18,83500.0
+South,Apparel,2025-08-25,83800.0
+South,Apparel,2025-09-01,84100.0
+South,Apparel,2025-09-08,84400.0
+South,Apparel,2025-09-15,84700.0
+South,Apparel,2025-09-22,85000.0
+South,Apparel,2025-09-29,85200.0
+South,Apparel,2025-10-06,85500.0
+South,Apparel,2025-10-13,85800.0
+South,Apparel,2025-10-20,86100.0
+South,Apparel,2025-10-27,86400.0
+South,Apparel,2025-11-03,86700.0
+South,Apparel,2025-11-10,87000.0
+South,Apparel,2025-11-17,87300.0
+South,Apparel,2025-11-24,87600.0
+South,Apparel,2025-12-01,87900.0
+South,Apparel,2025-12-08,119100.0
+South,Apparel,2025-12-15,119500.0
+South,Apparel,2025-12-22,119900.0
+South,Apparel,2025-12-29,120300.0
+South,Sports & Fitness,2025-01-06,61000.0
+South,Sports & Fitness,2025-01-13,61200.0
+South,Sports & Fitness,2025-01-20,61500.0
+South,Sports & Fitness,2025-01-27,61700.0
+South,Sports & Fitness,2025-02-03,62000.0
+South,Sports & Fitness,2025-02-10,62200.0
+South,Sports & Fitness,2025-02-17,62500.0
+South,Sports & Fitness,2025-02-24,62700.0
+South,Sports & Fitness,2025-03-03,63000.0
+South,Sports & Fitness,2025-03-10,63200.0
+South,Sports & Fitness,2025-03-17,63400.0
+South,Sports & Fitness,2025-03-24,63700.0
+South,Sports & Fitness,2025-03-31,63900.0
+South,Sports & Fitness,2025-04-07,64200.0
+South,Sports & Fitness,2025-04-14,64400.0
+South,Sports & Fitness,2025-04-21,64700.0
+South,Sports & Fitness,2025-04-28,64900.0
+South,Sports & Fitness,2025-05-05,65100.0
+South,Sports & Fitness,2025-05-12,65400.0
+South,Sports & Fitness,2025-05-19,65600.0
+South,Sports & Fitness,2025-05-26,65900.0
+South,Sports & Fitness,2025-06-02,66100.0
+South,Sports & Fitness,2025-06-09,66400.0
+South,Sports & Fitness,2025-06-16,66600.0
+South,Sports & Fitness,2025-06-23,66900.0
+South,Sports & Fitness,2025-06-30,67100.0
+South,Sports & Fitness,2025-07-07,67300.0
+South,Sports & Fitness,2025-07-14,67600.0
+South,Sports & Fitness,2025-07-21,67800.0
+South,Sports & Fitness,2025-07-28,68100.0
+South,Sports & Fitness,2025-08-04,68300.0
+South,Sports & Fitness,2025-08-11,68600.0
+South,Sports & Fitness,2025-08-18,68800.0
+South,Sports & Fitness,2025-08-25,69100.0
+South,Sports & Fitness,2025-09-01,69300.0
+South,Sports & Fitness,2025-09-08,69500.0
+South,Sports & Fitness,2025-09-15,69800.0
+South,Sports & Fitness,2025-09-22,70000.0
+South,Sports & Fitness,2025-09-29,70300.0
+South,Sports & Fitness,2025-10-06,70500.0
+South,Sports & Fitness,2025-10-13,70800.0
+South,Sports & Fitness,2025-10-20,71000.0
+South,Sports & Fitness,2025-10-27,71200.0
+South,Sports & Fitness,2025-11-03,71500.0
+South,Sports & Fitness,2025-11-10,71700.0
+South,Sports & Fitness,2025-11-17,72000.0
+South,Sports & Fitness,2025-11-24,72200.0
+South,Sports & Fitness,2025-12-01,72500.0
+South,Sports & Fitness,2025-12-08,98200.0
+South,Sports & Fitness,2025-12-15,98500.0
+South,Sports & Fitness,2025-12-22,98800.0
+South,Sports & Fitness,2025-12-29,99100.0
+South,Office Supplies,2025-01-06,42000.0
+South,Office Supplies,2025-01-13,42200.0
+South,Office Supplies,2025-01-20,42300.0
+South,Office Supplies,2025-01-27,42500.0
+South,Office Supplies,2025-02-03,42700.0
+South,Office Supplies,2025-02-10,42800.0
+South,Office Supplies,2025-02-17,43000.0
+South,Office Supplies,2025-02-24,43200.0
+South,Office Supplies,2025-03-03,43300.0
+South,Office Supplies,2025-03-10,43500.0
+South,Office Supplies,2025-03-17,43700.0
+South,Office Supplies,2025-03-24,43800.0
+South,Office Supplies,2025-03-31,44000.0
+South,Office Supplies,2025-04-07,44200.0
+South,Office Supplies,2025-04-14,44400.0
+South,Office Supplies,2025-04-21,44500.0
+South,Office Supplies,2025-04-28,44700.0
+South,Office Supplies,2025-05-05,44900.0
+South,Office Supplies,2025-05-12,45000.0
+South,Office Supplies,2025-05-19,45200.0
+South,Office Supplies,2025-05-26,45400.0
+South,Office Supplies,2025-06-02,45500.0
+South,Office Supplies,2025-06-09,45700.0
+South,Office Supplies,2025-06-16,45900.0
+South,Office Supplies,2025-06-23,46000.0
+South,Office Supplies,2025-06-30,46200.0
+South,Office Supplies,2025-07-07,46400.0
+South,Office Supplies,2025-07-14,46500.0
+South,Office Supplies,2025-07-21,46700.0
+South,Office Supplies,2025-07-28,46900.0
+South,Office Supplies,2025-08-04,47000.0
+South,Office Supplies,2025-08-11,47200.0
+South,Office Supplies,2025-08-18,47400.0
+South,Office Supplies,2025-08-25,47500.0
+South,Office Supplies,2025-09-01,47700.0
+South,Office Supplies,2025-09-08,47900.0
+South,Office Supplies,2025-09-15,48000.0
+South,Office Supplies,2025-09-22,48200.0
+South,Office Supplies,2025-09-29,48400.0
+South,Office Supplies,2025-10-06,48600.0
+South,Office Supplies,2025-10-13,48700.0
+South,Office Supplies,2025-10-20,48900.0
+South,Office Supplies,2025-10-27,49100.0
+South,Office Supplies,2025-11-03,49200.0
+South,Office Supplies,2025-11-10,49400.0
+South,Office Supplies,2025-11-17,49600.0
+South,Office Supplies,2025-11-24,49700.0
+South,Office Supplies,2025-12-01,49900.0
+South,Office Supplies,2025-12-08,67600.0
+South,Office Supplies,2025-12-15,67800.0
+South,Office Supplies,2025-12-22,68000.0
+South,Office Supplies,2025-12-29,68300.0
+East,Electronics,2025-01-06,185000.0
+East,Electronics,2025-01-13,185700.0
+East,Electronics,2025-01-20,186500.0
+East,Electronics,2025-01-27,187200.0
+East,Electronics,2025-02-03,188000.0
+East,Electronics,2025-02-10,188700.0
+East,Electronics,2025-02-17,189400.0
+East,Electronics,2025-02-24,190200.0
+East,Electronics,2025-03-03,190900.0
+East,Electronics,2025-03-10,191700.0
+East,Electronics,2025-03-17,192400.0
+East,Electronics,2025-03-24,193100.0
+East,Electronics,2025-03-31,193900.0
+East,Electronics,2025-04-07,194600.0
+East,Electronics,2025-04-14,195400.0
+East,Electronics,2025-04-21,196100.0
+East,Electronics,2025-04-28,196800.0
+East,Electronics,2025-05-05,197600.0
+East,Electronics,2025-05-12,198300.0
+East,Electronics,2025-05-19,199100.0
+East,Electronics,2025-05-26,199800.0
+East,Electronics,2025-06-02,200500.0
+East,Electronics,2025-06-09,201300.0
+East,Electronics,2025-06-16,202000.0
+East,Electronics,2025-06-23,202800.0
+East,Electronics,2025-06-30,203500.0
+East,Electronics,2025-07-07,204200.0
+East,Electronics,2025-07-14,205000.0
+East,Electronics,2025-07-21,205700.0
+East,Electronics,2025-07-28,206500.0
+East,Electronics,2025-08-04,207200.0
+East,Electronics,2025-08-11,207900.0
+East,Electronics,2025-08-18,208700.0
+East,Electronics,2025-08-25,209400.0
+East,Electronics,2025-09-01,210200.0
+East,Electronics,2025-09-08,210900.0
+East,Electronics,2025-09-15,211600.0
+East,Electronics,2025-09-22,212400.0
+East,Electronics,2025-09-29,213100.0
+East,Electronics,2025-10-06,213900.0
+East,Electronics,2025-10-13,214600.0
+East,Electronics,2025-10-20,215300.0
+East,Electronics,2025-10-27,216100.0
+East,Electronics,2025-11-03,216800.0
+East,Electronics,2025-11-10,217600.0
+East,Electronics,2025-11-17,218300.0
+East,Electronics,2025-11-24,219000.0
+East,Electronics,2025-12-01,219800.0
+East,Electronics,2025-12-08,297700.0
+East,Electronics,2025-12-15,298700.0
+East,Electronics,2025-12-22,299700.0
+East,Electronics,2025-12-29,300700.0
+East,Home & Kitchen,2025-01-06,96000.0
+East,Home & Kitchen,2025-01-13,96400.0
+East,Home & Kitchen,2025-01-20,96800.0
+East,Home & Kitchen,2025-01-27,97200.0
+East,Home & Kitchen,2025-02-03,97500.0
+East,Home & Kitchen,2025-02-10,97900.0
+East,Home & Kitchen,2025-02-17,98300.0
+East,Home & Kitchen,2025-02-24,98700.0
+East,Home & Kitchen,2025-03-03,99100.0
+East,Home & Kitchen,2025-03-10,99500.0
+East,Home & Kitchen,2025-03-17,99800.0
+East,Home & Kitchen,2025-03-24,100200.0
+East,Home & Kitchen,2025-03-31,100600.0
+East,Home & Kitchen,2025-04-07,101000.0
+East,Home & Kitchen,2025-04-14,101400.0
+East,Home & Kitchen,2025-04-21,101800.0
+East,Home & Kitchen,2025-04-28,102100.0
+East,Home & Kitchen,2025-05-05,102500.0
+East,Home & Kitchen,2025-05-12,102900.0
+East,Home & Kitchen,2025-05-19,103300.0
+East,Home & Kitchen,2025-05-26,103700.0
+East,Home & Kitchen,2025-06-02,104100.0
+East,Home & Kitchen,2025-06-09,104400.0
+East,Home & Kitchen,2025-06-16,104800.0
+East,Home & Kitchen,2025-06-23,105200.0
+East,Home & Kitchen,2025-06-30,105600.0
+East,Home & Kitchen,2025-07-07,106000.0
+East,Home & Kitchen,2025-07-14,106400.0
+East,Home & Kitchen,2025-07-21,106800.0
+East,Home & Kitchen,2025-07-28,107100.0
+East,Home & Kitchen,2025-08-04,107500.0
+East,Home & Kitchen,2025-08-11,107900.0
+East,Home & Kitchen,2025-08-18,108300.0
+East,Home & Kitchen,2025-08-25,108700.0
+East,Home & Kitchen,2025-09-01,109100.0
+East,Home & Kitchen,2025-09-08,109400.0
+East,Home & Kitchen,2025-09-15,109800.0
+East,Home & Kitchen,2025-09-22,110200.0
+East,Home & Kitchen,2025-09-29,110600.0
+East,Home & Kitchen,2025-10-06,111000.0
+East,Home & Kitchen,2025-10-13,111400.0
+East,Home & Kitchen,2025-10-20,111700.0
+East,Home & Kitchen,2025-10-27,112100.0
+East,Home & Kitchen,2025-11-03,112500.0
+East,Home & Kitchen,2025-11-10,112900.0
+East,Home & Kitchen,2025-11-17,113300.0
+East,Home & Kitchen,2025-11-24,113700.0
+East,Home & Kitchen,2025-12-01,114000.0
+East,Home & Kitchen,2025-12-08,154500.0
+East,Home & Kitchen,2025-12-15,155000.0
+East,Home & Kitchen,2025-12-22,155500.0
+East,Home & Kitchen,2025-12-29,156000.0
+East,Apparel,2025-01-06,74000.0
+East,Apparel,2025-01-13,74300.0
+East,Apparel,2025-01-20,74600.0
+East,Apparel,2025-01-27,74900.0
+East,Apparel,2025-02-03,75200.0
+East,Apparel,2025-02-10,75500.0
+East,Apparel,2025-02-17,75800.0
+East,Apparel,2025-02-24,76100.0
+East,Apparel,2025-03-03,76400.0
+East,Apparel,2025-03-10,76700.0
+East,Apparel,2025-03-17,77000.0
+East,Apparel,2025-03-24,77300.0
+East,Apparel,2025-03-31,77600.0
+East,Apparel,2025-04-07,77800.0
+East,Apparel,2025-04-14,78100.0
+East,Apparel,2025-04-21,78400.0
+East,Apparel,2025-04-28,78700.0
+East,Apparel,2025-05-05,79000.0
+East,Apparel,2025-05-12,79300.0
+East,Apparel,2025-05-19,79600.0
+East,Apparel,2025-05-26,79900.0
+East,Apparel,2025-06-02,80200.0
+East,Apparel,2025-06-09,80500.0
+East,Apparel,2025-06-16,80800.0
+East,Apparel,2025-06-23,81100.0
+East,Apparel,2025-06-30,81400.0
+East,Apparel,2025-07-07,81700.0
+East,Apparel,2025-07-14,82000.0
+East,Apparel,2025-07-21,82300.0
+East,Apparel,2025-07-28,82600.0
+East,Apparel,2025-08-04,82900.0
+East,Apparel,2025-08-11,83200.0
+East,Apparel,2025-08-18,83500.0
+East,Apparel,2025-08-25,83800.0
+East,Apparel,2025-09-01,84100.0
+East,Apparel,2025-09-08,84400.0
+East,Apparel,2025-09-15,84700.0
+East,Apparel,2025-09-22,85000.0
+East,Apparel,2025-09-29,85200.0
+East,Apparel,2025-10-06,85500.0
+East,Apparel,2025-10-13,85800.0
+East,Apparel,2025-10-20,86100.0
+East,Apparel,2025-10-27,86400.0
+East,Apparel,2025-11-03,86700.0
+East,Apparel,2025-11-10,87000.0
+East,Apparel,2025-11-17,87300.0
+East,Apparel,2025-11-24,87600.0
+East,Apparel,2025-12-01,87900.0
+East,Apparel,2025-12-08,119100.0
+East,Apparel,2025-12-15,119500.0
+East,Apparel,2025-12-22,119900.0
+East,Apparel,2025-12-29,120300.0
+East,Sports & Fitness,2025-01-06,61000.0
+East,Sports & Fitness,2025-01-13,61200.0
+East,Sports & Fitness,2025-01-20,61500.0
+East,Sports & Fitness,2025-01-27,61700.0
+East,Sports & Fitness,2025-02-03,62000.0
+East,Sports & Fitness,2025-02-10,62200.0
+East,Sports & Fitness,2025-02-17,62500.0
+East,Sports & Fitness,2025-02-24,62700.0
+East,Sports & Fitness,2025-03-03,63000.0
+East,Sports & Fitness,2025-03-10,63200.0
+East,Sports & Fitness,2025-03-17,63400.0
+East,Sports & Fitness,2025-03-24,63700.0
+East,Sports & Fitness,2025-03-31,63900.0
+East,Sports & Fitness,2025-04-07,64200.0
+East,Sports & Fitness,2025-04-14,64400.0
+East,Sports & Fitness,2025-04-21,64700.0
+East,Sports & Fitness,2025-04-28,64900.0
+East,Sports & Fitness,2025-05-05,65100.0
+East,Sports & Fitness,2025-05-12,65400.0
+East,Sports & Fitness,2025-05-19,65600.0
+East,Sports & Fitness,2025-05-26,65900.0
+East,Sports & Fitness,2025-06-02,66100.0
+East,Sports & Fitness,2025-06-09,66400.0
+East,Sports & Fitness,2025-06-16,66600.0
+East,Sports & Fitness,2025-06-23,66900.0
+East,Sports & Fitness,2025-06-30,67100.0
+East,Sports & Fitness,2025-07-07,67300.0
+East,Sports & Fitness,2025-07-14,67600.0
+East,Sports & Fitness,2025-07-21,67800.0
+East,Sports & Fitness,2025-07-28,68100.0
+East,Sports & Fitness,2025-08-04,68300.0
+East,Sports & Fitness,2025-08-11,68600.0
+East,Sports & Fitness,2025-08-18,68800.0
+East,Sports & Fitness,2025-08-25,69100.0
+East,Sports & Fitness,2025-09-01,69300.0
+East,Sports & Fitness,2025-09-08,69500.0
+East,Sports & Fitness,2025-09-15,69800.0
+East,Sports & Fitness,2025-09-22,70000.0
+East,Sports & Fitness,2025-09-29,70300.0
+East,Sports & Fitness,2025-10-06,70500.0
+East,Sports & Fitness,2025-10-13,70800.0
+East,Sports & Fitness,2025-10-20,71000.0
+East,Sports & Fitness,2025-10-27,71200.0
+East,Sports & Fitness,2025-11-03,71500.0
+East,Sports & Fitness,2025-11-10,71700.0
+East,Sports & Fitness,2025-11-17,72000.0
+East,Sports & Fitness,2025-11-24,72200.0
+East,Sports & Fitness,2025-12-01,72500.0
+East,Sports & Fitness,2025-12-08,98200.0
+East,Sports & Fitness,2025-12-15,98500.0
+East,Sports & Fitness,2025-12-22,98800.0
+East,Sports & Fitness,2025-12-29,99100.0
+East,Office Supplies,2025-01-06,42000.0
+East,Office Supplies,2025-01-13,42200.0
+East,Office Supplies,2025-01-20,42300.0
+East,Office Supplies,2025-01-27,42500.0
+East,Office Supplies,2025-02-03,42700.0
+East,Office Supplies,2025-02-10,42800.0
+East,Office Supplies,2025-02-17,43000.0
+East,Office Supplies,2025-02-24,43200.0
+East,Office Supplies,2025-03-03,43300.0
+East,Office Supplies,2025-03-10,43500.0
+East,Office Supplies,2025-03-17,43700.0
+East,Office Supplies,2025-03-24,43800.0
+East,Office Supplies,2025-03-31,44000.0
+East,Office Supplies,2025-04-07,44200.0
+East,Office Supplies,2025-04-14,44400.0
+East,Office Supplies,2025-04-21,44500.0
+East,Office Supplies,2025-04-28,44700.0
+East,Office Supplies,2025-05-05,44900.0
+East,Office Supplies,2025-05-12,45000.0
+East,Office Supplies,2025-05-19,45200.0
+East,Office Supplies,2025-05-26,45400.0
+East,Office Supplies,2025-06-02,45500.0
+East,Office Supplies,2025-06-09,45700.0
+East,Office Supplies,2025-06-16,45900.0
+East,Office Supplies,2025-06-23,46000.0
+East,Office Supplies,2025-06-30,46200.0
+East,Office Supplies,2025-07-07,46400.0
+East,Office Supplies,2025-07-14,46500.0
+East,Office Supplies,2025-07-21,46700.0
+East,Office Supplies,2025-07-28,46900.0
+East,Office Supplies,2025-08-04,47000.0
+East,Office Supplies,2025-08-11,47200.0
+East,Office Supplies,2025-08-18,47400.0
+East,Office Supplies,2025-08-25,47500.0
+East,Office Supplies,2025-09-01,47700.0
+East,Office Supplies,2025-09-08,47900.0
+East,Office Supplies,2025-09-15,48000.0
+East,Office Supplies,2025-09-22,48200.0
+East,Office Supplies,2025-09-29,48400.0
+East,Office Supplies,2025-10-06,48600.0
+East,Office Supplies,2025-10-13,48700.0
+East,Office Supplies,2025-10-20,48900.0
+East,Office Supplies,2025-10-27,49100.0
+East,Office Supplies,2025-11-03,49200.0
+East,Office Supplies,2025-11-10,49400.0
+East,Office Supplies,2025-11-17,49600.0
+East,Office Supplies,2025-11-24,49700.0
+East,Office Supplies,2025-12-01,49900.0
+East,Office Supplies,2025-12-08,67600.0
+East,Office Supplies,2025-12-15,67800.0
+East,Office Supplies,2025-12-22,68000.0
+East,Office Supplies,2025-12-29,68300.0
+West,Electronics,2025-01-06,185000.0
+West,Electronics,2025-01-13,185700.0
+West,Electronics,2025-01-20,186500.0
+West,Electronics,2025-01-27,187200.0
+West,Electronics,2025-02-03,188000.0
+West,Electronics,2025-02-10,188700.0
+West,Electronics,2025-02-17,189400.0
+West,Electronics,2025-02-24,190200.0
+West,Electronics,2025-03-03,190900.0
+West,Electronics,2025-03-10,191700.0
+West,Electronics,2025-03-17,192400.0
+West,Electronics,2025-03-24,193100.0
+West,Electronics,2025-03-31,193900.0
+West,Electronics,2025-04-07,194600.0
+West,Electronics,2025-04-14,195400.0
+West,Electronics,2025-04-21,196100.0
+West,Electronics,2025-04-28,196800.0
+West,Electronics,2025-05-05,197600.0
+West,Electronics,2025-05-12,198300.0
+West,Electronics,2025-05-19,199100.0
+West,Electronics,2025-05-26,199800.0
+West,Electronics,2025-06-02,200500.0
+West,Electronics,2025-06-09,201300.0
+West,Electronics,2025-06-16,202000.0
+West,Electronics,2025-06-23,202800.0
+West,Electronics,2025-06-30,203500.0
+West,Electronics,2025-07-07,204200.0
+West,Electronics,2025-07-14,205000.0
+West,Electronics,2025-07-21,205700.0
+West,Electronics,2025-07-28,206500.0
+West,Electronics,2025-08-04,207200.0
+West,Electronics,2025-08-11,207900.0
+West,Electronics,2025-08-18,208700.0
+West,Electronics,2025-08-25,209400.0
+West,Electronics,2025-09-01,210200.0
+West,Electronics,2025-09-08,210900.0
+West,Electronics,2025-09-15,211600.0
+West,Electronics,2025-09-22,212400.0
+West,Electronics,2025-09-29,213100.0
+West,Electronics,2025-10-06,213900.0
+West,Electronics,2025-10-13,214600.0
+West,Electronics,2025-10-20,215300.0
+West,Electronics,2025-10-27,216100.0
+West,Electronics,2025-11-03,216800.0
+West,Electronics,2025-11-10,217600.0
+West,Electronics,2025-11-17,218300.0
+West,Electronics,2025-11-24,219000.0
+West,Electronics,2025-12-01,219800.0
+West,Electronics,2025-12-08,297700.0
+West,Electronics,2025-12-15,298700.0
+West,Electronics,2025-12-22,299700.0
+West,Electronics,2025-12-29,300700.0
+West,Home & Kitchen,2025-01-06,96000.0
+West,Home & Kitchen,2025-01-13,96400.0
+West,Home & Kitchen,2025-01-20,96800.0
+West,Home & Kitchen,2025-01-27,97200.0
+West,Home & Kitchen,2025-02-03,97500.0
+West,Home & Kitchen,2025-02-10,97900.0
+West,Home & Kitchen,2025-02-17,98300.0
+West,Home & Kitchen,2025-02-24,98700.0
+West,Home & Kitchen,2025-03-03,99100.0
+West,Home & Kitchen,2025-03-10,99500.0
+West,Home & Kitchen,2025-03-17,99800.0
+West,Home & Kitchen,2025-03-24,100200.0
+West,Home & Kitchen,2025-03-31,100600.0
+West,Home & Kitchen,2025-04-07,101000.0
+West,Home & Kitchen,2025-04-14,101400.0
+West,Home & Kitchen,2025-04-21,101800.0
+West,Home & Kitchen,2025-04-28,102100.0
+West,Home & Kitchen,2025-05-05,102500.0
+West,Home & Kitchen,2025-05-12,102900.0
+West,Home & Kitchen,2025-05-19,103300.0
+West,Home & Kitchen,2025-05-26,103700.0
+West,Home & Kitchen,2025-06-02,104100.0
+West,Home & Kitchen,2025-06-09,104400.0
+West,Home & Kitchen,2025-06-16,104800.0
+West,Home & Kitchen,2025-06-23,105200.0
+West,Home & Kitchen,2025-06-30,105600.0
+West,Home & Kitchen,2025-07-07,106000.0
+West,Home & Kitchen,2025-07-14,106400.0
+West,Home & Kitchen,2025-07-21,106800.0
+West,Home & Kitchen,2025-07-28,107100.0
+West,Home & Kitchen,2025-08-04,107500.0
+West,Home & Kitchen,2025-08-11,107900.0
+West,Home & Kitchen,2025-08-18,108300.0
+West,Home & Kitchen,2025-08-25,108700.0
+West,Home & Kitchen,2025-09-01,109100.0
+West,Home & Kitchen,2025-09-08,109400.0
+West,Home & Kitchen,2025-09-15,109800.0
+West,Home & Kitchen,2025-09-22,110200.0
+West,Home & Kitchen,2025-09-29,110600.0
+West,Home & Kitchen,2025-10-06,111000.0
+West,Home & Kitchen,2025-10-13,111400.0
+West,Home & Kitchen,2025-10-20,111700.0
+West,Home & Kitchen,2025-10-27,112100.0
+West,Home & Kitchen,2025-11-03,112500.0
+West,Home & Kitchen,2025-11-10,112900.0
+West,Home & Kitchen,2025-11-17,113300.0
+West,Home & Kitchen,2025-11-24,113700.0
+West,Home & Kitchen,2025-12-01,114000.0
+West,Home & Kitchen,2025-12-08,154500.0
+West,Home & Kitchen,2025-12-15,155000.0
+West,Home & Kitchen,2025-12-22,155500.0
+West,Home & Kitchen,2025-12-29,156000.0
+West,Apparel,2025-01-06,74000.0
+West,Apparel,2025-01-13,74300.0
+West,Apparel,2025-01-20,74600.0
+West,Apparel,2025-01-27,74900.0
+West,Apparel,2025-02-03,75200.0
+West,Apparel,2025-02-10,75500.0
+West,Apparel,2025-02-17,75800.0
+West,Apparel,2025-02-24,76100.0
+West,Apparel,2025-03-03,76400.0
+West,Apparel,2025-03-10,76700.0
+West,Apparel,2025-03-17,77000.0
+West,Apparel,2025-03-24,77300.0
+West,Apparel,2025-03-31,77600.0
+West,Apparel,2025-04-07,77800.0
+West,Apparel,2025-04-14,78100.0
+West,Apparel,2025-04-21,78400.0
+West,Apparel,2025-04-28,78700.0
+West,Apparel,2025-05-05,79000.0
+West,Apparel,2025-05-12,79300.0
+West,Apparel,2025-05-19,79600.0
+West,Apparel,2025-05-26,79900.0
+West,Apparel,2025-06-02,80200.0
+West,Apparel,2025-06-09,80500.0
+West,Apparel,2025-06-16,80800.0
+West,Apparel,2025-06-23,81100.0
+West,Apparel,2025-06-30,81400.0
+West,Apparel,2025-07-07,81700.0
+West,Apparel,2025-07-14,82000.0
+West,Apparel,2025-07-21,82300.0
+West,Apparel,2025-07-28,82600.0
+West,Apparel,2025-08-04,82900.0
+West,Apparel,2025-08-11,83200.0
+West,Apparel,2025-08-18,83500.0
+West,Apparel,2025-08-25,83800.0
+West,Apparel,2025-09-01,84100.0
+West,Apparel,2025-09-08,84400.0
+West,Apparel,2025-09-15,84700.0
+West,Apparel,2025-09-22,85000.0
+West,Apparel,2025-09-29,85200.0
+West,Apparel,2025-10-06,85500.0
+West,Apparel,2025-10-13,85800.0
+West,Apparel,2025-10-20,86100.0
+West,Apparel,2025-10-27,86400.0
+West,Apparel,2025-11-03,86700.0
+West,Apparel,2025-11-10,87000.0
+West,Apparel,2025-11-17,87300.0
+West,Apparel,2025-11-24,87600.0
+West,Apparel,2025-12-01,87900.0
+West,Apparel,2025-12-08,119100.0
+West,Apparel,2025-12-15,119500.0
+West,Apparel,2025-12-22,119900.0
+West,Apparel,2025-12-29,120300.0
+West,Sports & Fitness,2025-01-06,61000.0
+West,Sports & Fitness,2025-01-13,61200.0
+West,Sports & Fitness,2025-01-20,61500.0
+West,Sports & Fitness,2025-01-27,61700.0
+West,Sports & Fitness,2025-02-03,62000.0
+West,Sports & Fitness,2025-02-10,62200.0
+West,Sports & Fitness,2025-02-17,62500.0
+West,Sports & Fitness,2025-02-24,62700.0
+West,Sports & Fitness,2025-03-03,63000.0
+West,Sports & Fitness,2025-03-10,63200.0
+West,Sports & Fitness,2025-03-17,63400.0
+West,Sports & Fitness,2025-03-24,63700.0
+West,Sports & Fitness,2025-03-31,63900.0
+West,Sports & Fitness,2025-04-07,64200.0
+West,Sports & Fitness,2025-04-14,64400.0
+West,Sports & Fitness,2025-04-21,64700.0
+West,Sports & Fitness,2025-04-28,64900.0
+West,Sports & Fitness,2025-05-05,65100.0
+West,Sports & Fitness,2025-05-12,65400.0
+West,Sports & Fitness,2025-05-19,65600.0
+West,Sports & Fitness,2025-05-26,65900.0
+West,Sports & Fitness,2025-06-02,66100.0
+West,Sports & Fitness,2025-06-09,66400.0
+West,Sports & Fitness,2025-06-16,66600.0
+West,Sports & Fitness,2025-06-23,66900.0
+West,Sports & Fitness,2025-06-30,67100.0
+West,Sports & Fitness,2025-07-07,67300.0
+West,Sports & Fitness,2025-07-14,67600.0
+West,Sports & Fitness,2025-07-21,67800.0
+West,Sports & Fitness,2025-07-28,68100.0
+West,Sports & Fitness,2025-08-04,68300.0
+West,Sports & Fitness,2025-08-11,68600.0
+West,Sports & Fitness,2025-08-18,68800.0
+West,Sports & Fitness,2025-08-25,69100.0
+West,Sports & Fitness,2025-09-01,69300.0
+West,Sports & Fitness,2025-09-08,69500.0
+West,Sports & Fitness,2025-09-15,69800.0
+West,Sports & Fitness,2025-09-22,70000.0
+West,Sports & Fitness,2025-09-29,70300.0
+West,Sports & Fitness,2025-10-06,70500.0
+West,Sports & Fitness,2025-10-13,70800.0
+West,Sports & Fitness,2025-10-20,71000.0
+West,Sports & Fitness,2025-10-27,71200.0
+West,Sports & Fitness,2025-11-03,71500.0
+West,Sports & Fitness,2025-11-10,71700.0
+West,Sports & Fitness,2025-11-17,72000.0
+West,Sports & Fitness,2025-11-24,72200.0
+West,Sports & Fitness,2025-12-01,72500.0
+West,Sports & Fitness,2025-12-08,98200.0
+West,Sports & Fitness,2025-12-15,98500.0
+West,Sports & Fitness,2025-12-22,98800.0
+West,Sports & Fitness,2025-12-29,99100.0
+West,Office Supplies,2025-01-06,42000.0
+West,Office Supplies,2025-01-13,42200.0
+West,Office Supplies,2025-01-20,42300.0
+West,Office Supplies,2025-01-27,42500.0
+West,Office Supplies,2025-02-03,42700.0
+West,Office Supplies,2025-02-10,42800.0
+West,Office Supplies,2025-02-17,43000.0
+West,Office Supplies,2025-02-24,43200.0
+West,Office Supplies,2025-03-03,43300.0
+West,Office Supplies,2025-03-10,43500.0
+West,Office Supplies,2025-03-17,43700.0
+West,Office Supplies,2025-03-24,43800.0
+West,Office Supplies,2025-03-31,44000.0
+West,Office Supplies,2025-04-07,44200.0
+West,Office Supplies,2025-04-14,44400.0
+West,Office Supplies,2025-04-21,44500.0
+West,Office Supplies,2025-04-28,44700.0
+West,Office Supplies,2025-05-05,44900.0
+West,Office Supplies,2025-05-12,45000.0
+West,Office Supplies,2025-05-19,45200.0
+West,Office Supplies,2025-05-26,45400.0
+West,Office Supplies,2025-06-02,45500.0
+West,Office Supplies,2025-06-09,45700.0
+West,Office Supplies,2025-06-16,45900.0
+West,Office Supplies,2025-06-23,46000.0
+West,Office Supplies,2025-06-30,46200.0
+West,Office Supplies,2025-07-07,46400.0
+West,Office Supplies,2025-07-14,46500.0
+West,Office Supplies,2025-07-21,46700.0
+West,Office Supplies,2025-07-28,46900.0
+West,Office Supplies,2025-08-04,47000.0
+West,Office Supplies,2025-08-11,47200.0
+West,Office Supplies,2025-08-18,47400.0
+West,Office Supplies,2025-08-25,47500.0
+West,Office Supplies,2025-09-01,47700.0
+West,Office Supplies,2025-09-08,47900.0
+West,Office Supplies,2025-09-15,48000.0
+West,Office Supplies,2025-09-22,48200.0
+West,Office Supplies,2025-09-29,48400.0
+West,Office Supplies,2025-10-06,48600.0
+West,Office Supplies,2025-10-13,48700.0
+West,Office Supplies,2025-10-20,48900.0
+West,Office Supplies,2025-10-27,49100.0
+West,Office Supplies,2025-11-03,49200.0
+West,Office Supplies,2025-11-10,49400.0
+West,Office Supplies,2025-11-17,49600.0
+West,Office Supplies,2025-11-24,49700.0
+West,Office Supplies,2025-12-01,49900.0
+West,Office Supplies,2025-12-08,67600.0
+West,Office Supplies,2025-12-15,67800.0
+West,Office Supplies,2025-12-22,68000.0
+West,Office Supplies,2025-12-29,68300.0
+Central,Electronics,2025-01-06,185000.0
+Central,Electronics,2025-01-13,185700.0
+Central,Electronics,2025-01-20,186500.0
+Central,Electronics,2025-01-27,187200.0
+Central,Electronics,2025-02-03,188000.0
+Central,Electronics,2025-02-10,188700.0
+Central,Electronics,2025-02-17,189400.0
+Central,Electronics,2025-02-24,190200.0
+Central,Electronics,2025-03-03,190900.0
+Central,Electronics,2025-03-10,191700.0
+Central,Electronics,2025-03-17,192400.0
+Central,Electronics,2025-03-24,193100.0
+Central,Electronics,2025-03-31,193900.0
+Central,Electronics,2025-04-07,194600.0
+Central,Electronics,2025-04-14,195400.0
+Central,Electronics,2025-04-21,196100.0
+Central,Electronics,2025-04-28,196800.0
+Central,Electronics,2025-05-05,197600.0
+Central,Electronics,2025-05-12,198300.0
+Central,Electronics,2025-05-19,199100.0
+Central,Electronics,2025-05-26,199800.0
+Central,Electronics,2025-06-02,200500.0
+Central,Electronics,2025-06-09,201300.0
+Central,Electronics,2025-06-16,202000.0
+Central,Electronics,2025-06-23,202800.0
+Central,Electronics,2025-06-30,203500.0
+Central,Electronics,2025-07-07,204200.0
+Central,Electronics,2025-07-14,205000.0
+Central,Electronics,2025-07-21,205700.0
+Central,Electronics,2025-07-28,206500.0
+Central,Electronics,2025-08-04,207200.0
+Central,Electronics,2025-08-11,207900.0
+Central,Electronics,2025-08-18,208700.0
+Central,Electronics,2025-08-25,209400.0
+Central,Electronics,2025-09-01,210200.0
+Central,Electronics,2025-09-08,210900.0
+Central,Electronics,2025-09-15,211600.0
+Central,Electronics,2025-09-22,212400.0
+Central,Electronics,2025-09-29,213100.0
+Central,Electronics,2025-10-06,213900.0
+Central,Electronics,2025-10-13,214600.0
+Central,Electronics,2025-10-20,215300.0
+Central,Electronics,2025-10-27,216100.0
+Central,Electronics,2025-11-03,216800.0
+Central,Electronics,2025-11-10,217600.0
+Central,Electronics,2025-11-17,218300.0
+Central,Electronics,2025-11-24,219000.0
+Central,Electronics,2025-12-01,219800.0
+Central,Electronics,2025-12-08,297700.0
+Central,Electronics,2025-12-15,298700.0
+Central,Electronics,2025-12-22,299700.0
+Central,Electronics,2025-12-29,300700.0
+Central,Home & Kitchen,2025-01-06,96000.0
+Central,Home & Kitchen,2025-01-13,96400.0
+Central,Home & Kitchen,2025-01-20,96800.0
+Central,Home & Kitchen,2025-01-27,97200.0
+Central,Home & Kitchen,2025-02-03,97500.0
+Central,Home & Kitchen,2025-02-10,97900.0
+Central,Home & Kitchen,2025-02-17,98300.0
+Central,Home & Kitchen,2025-02-24,98700.0
+Central,Home & Kitchen,2025-03-03,99100.0
+Central,Home & Kitchen,2025-03-10,99500.0
+Central,Home & Kitchen,2025-03-17,99800.0
+Central,Home & Kitchen,2025-03-24,100200.0
+Central,Home & Kitchen,2025-03-31,100600.0
+Central,Home & Kitchen,2025-04-07,101000.0
+Central,Home & Kitchen,2025-04-14,101400.0
+Central,Home & Kitchen,2025-04-21,101800.0
+Central,Home & Kitchen,2025-04-28,102100.0
+Central,Home & Kitchen,2025-05-05,102500.0
+Central,Home & Kitchen,2025-05-12,102900.0
+Central,Home & Kitchen,2025-05-19,103300.0
+Central,Home & Kitchen,2025-05-26,103700.0
+Central,Home & Kitchen,2025-06-02,104100.0
+Central,Home & Kitchen,2025-06-09,104400.0
+Central,Home & Kitchen,2025-06-16,104800.0
+Central,Home & Kitchen,2025-06-23,105200.0
+Central,Home & Kitchen,2025-06-30,105600.0
+Central,Home & Kitchen,2025-07-07,106000.0
+Central,Home & Kitchen,2025-07-14,106400.0
+Central,Home & Kitchen,2025-07-21,106800.0
+Central,Home & Kitchen,2025-07-28,107100.0
+Central,Home & Kitchen,2025-08-04,107500.0
+Central,Home & Kitchen,2025-08-11,107900.0
+Central,Home & Kitchen,2025-08-18,108300.0
+Central,Home & Kitchen,2025-08-25,108700.0
+Central,Home & Kitchen,2025-09-01,109100.0
+Central,Home & Kitchen,2025-09-08,109400.0
+Central,Home & Kitchen,2025-09-15,109800.0
+Central,Home & Kitchen,2025-09-22,110200.0
+Central,Home & Kitchen,2025-09-29,110600.0
+Central,Home & Kitchen,2025-10-06,111000.0
+Central,Home & Kitchen,2025-10-13,111400.0
+Central,Home & Kitchen,2025-10-20,111700.0
+Central,Home & Kitchen,2025-10-27,112100.0
+Central,Home & Kitchen,2025-11-03,112500.0
+Central,Home & Kitchen,2025-11-10,112900.0
+Central,Home & Kitchen,2025-11-17,113300.0
+Central,Home & Kitchen,2025-11-24,113700.0
+Central,Home & Kitchen,2025-12-01,114000.0
+Central,Home & Kitchen,2025-12-08,154500.0
+Central,Home & Kitchen,2025-12-15,155000.0
+Central,Home & Kitchen,2025-12-22,155500.0
+Central,Home & Kitchen,2025-12-29,156000.0
+Central,Apparel,2025-01-06,74000.0
+Central,Apparel,2025-01-13,74300.0
+Central,Apparel,2025-01-20,74600.0
+Central,Apparel,2025-01-27,74900.0
+Central,Apparel,2025-02-03,75200.0
+Central,Apparel,2025-02-10,75500.0
+Central,Apparel,2025-02-17,75800.0
+Central,Apparel,2025-02-24,76100.0
+Central,Apparel,2025-03-03,76400.0
+Central,Apparel,2025-03-10,76700.0
+Central,Apparel,2025-03-17,77000.0
+Central,Apparel,2025-03-24,77300.0
+Central,Apparel,2025-03-31,77600.0
+Central,Apparel,2025-04-07,77800.0
+Central,Apparel,2025-04-14,78100.0
+Central,Apparel,2025-04-21,78400.0
+Central,Apparel,2025-04-28,78700.0
+Central,Apparel,2025-05-05,79000.0
+Central,Apparel,2025-05-12,79300.0
+Central,Apparel,2025-05-19,79600.0
+Central,Apparel,2025-05-26,79900.0
+Central,Apparel,2025-06-02,80200.0
+Central,Apparel,2025-06-09,80500.0
+Central,Apparel,2025-06-16,80800.0
+Central,Apparel,2025-06-23,81100.0
+Central,Apparel,2025-06-30,81400.0
+Central,Apparel,2025-07-07,81700.0
+Central,Apparel,2025-07-14,82000.0
+Central,Apparel,2025-07-21,82300.0
+Central,Apparel,2025-07-28,82600.0
+Central,Apparel,2025-08-04,82900.0
+Central,Apparel,2025-08-11,83200.0
+Central,Apparel,2025-08-18,83500.0
+Central,Apparel,2025-08-25,83800.0
+Central,Apparel,2025-09-01,84100.0
+Central,Apparel,2025-09-08,84400.0
+Central,Apparel,2025-09-15,84700.0
+Central,Apparel,2025-09-22,85000.0
+Central,Apparel,2025-09-29,85200.0
+Central,Apparel,2025-10-06,85500.0
+Central,Apparel,2025-10-13,85800.0
+Central,Apparel,2025-10-20,86100.0
+Central,Apparel,2025-10-27,86400.0
+Central,Apparel,2025-11-03,86700.0
+Central,Apparel,2025-11-10,87000.0
+Central,Apparel,2025-11-17,87300.0
+Central,Apparel,2025-11-24,87600.0
+Central,Apparel,2025-12-01,87900.0
+Central,Apparel,2025-12-08,119100.0
+Central,Apparel,2025-12-15,119500.0
+Central,Apparel,2025-12-22,119900.0
+Central,Apparel,2025-12-29,120300.0
+Central,Sports & Fitness,2025-01-06,61000.0
+Central,Sports & Fitness,2025-01-13,61200.0
+Central,Sports & Fitness,2025-01-20,61500.0
+Central,Sports & Fitness,2025-01-27,61700.0
+Central,Sports & Fitness,2025-02-03,62000.0
+Central,Sports & Fitness,2025-02-10,62200.0
+Central,Sports & Fitness,2025-02-17,62500.0
+Central,Sports & Fitness,2025-02-24,62700.0
+Central,Sports & Fitness,2025-03-03,63000.0
+Central,Sports & Fitness,2025-03-10,63200.0
+Central,Sports & Fitness,2025-03-17,63400.0
+Central,Sports & Fitness,2025-03-24,63700.0
+Central,Sports & Fitness,2025-03-31,63900.0
+Central,Sports & Fitness,2025-04-07,64200.0
+Central,Sports & Fitness,2025-04-14,64400.0
+Central,Sports & Fitness,2025-04-21,64700.0
+Central,Sports & Fitness,2025-04-28,64900.0
+Central,Sports & Fitness,2025-05-05,65100.0
+Central,Sports & Fitness,2025-05-12,65400.0
+Central,Sports & Fitness,2025-05-19,65600.0
+Central,Sports & Fitness,2025-05-26,65900.0
+Central,Sports & Fitness,2025-06-02,66100.0
+Central,Sports & Fitness,2025-06-09,66400.0
+Central,Sports & Fitness,2025-06-16,66600.0
+Central,Sports & Fitness,2025-06-23,66900.0
+Central,Sports & Fitness,2025-06-30,67100.0
+Central,Sports & Fitness,2025-07-07,67300.0
+Central,Sports & Fitness,2025-07-14,67600.0
+Central,Sports & Fitness,2025-07-21,67800.0
+Central,Sports & Fitness,2025-07-28,68100.0
+Central,Sports & Fitness,2025-08-04,68300.0
+Central,Sports & Fitness,2025-08-11,68600.0
+Central,Sports & Fitness,2025-08-18,68800.0
+Central,Sports & Fitness,2025-08-25,69100.0
+Central,Sports & Fitness,2025-09-01,69300.0
+Central,Sports & Fitness,2025-09-08,69500.0
+Central,Sports & Fitness,2025-09-15,69800.0
+Central,Sports & Fitness,2025-09-22,70000.0
+Central,Sports & Fitness,2025-09-29,70300.0
+Central,Sports & Fitness,2025-10-06,70500.0
+Central,Sports & Fitness,2025-10-13,70800.0
+Central,Sports & Fitness,2025-10-20,71000.0
+Central,Sports & Fitness,2025-10-27,71200.0
+Central,Sports & Fitness,2025-11-03,71500.0
+Central,Sports & Fitness,2025-11-10,71700.0
+Central,Sports & Fitness,2025-11-17,72000.0
+Central,Sports & Fitness,2025-11-24,72200.0
+Central,Sports & Fitness,2025-12-01,72500.0
+Central,Sports & Fitness,2025-12-08,98200.0
+Central,Sports & Fitness,2025-12-15,98500.0
+Central,Sports & Fitness,2025-12-22,98800.0
+Central,Sports & Fitness,2025-12-29,99100.0
+Central,Office Supplies,2025-01-06,42000.0
+Central,Office Supplies,2025-01-13,42200.0
+Central,Office Supplies,2025-01-20,42300.0
+Central,Office Supplies,2025-01-27,42500.0
+Central,Office Supplies,2025-02-03,42700.0
+Central,Office Supplies,2025-02-10,42800.0
+Central,Office Supplies,2025-02-17,43000.0
+Central,Office Supplies,2025-02-24,43200.0
+Central,Office Supplies,2025-03-03,43300.0
+Central,Office Supplies,2025-03-10,43500.0
+Central,Office Supplies,2025-03-17,43700.0
+Central,Office Supplies,2025-03-24,43800.0
+Central,Office Supplies,2025-03-31,44000.0
+Central,Office Supplies,2025-04-07,44200.0
+Central,Office Supplies,2025-04-14,44400.0
+Central,Office Supplies,2025-04-21,44500.0
+Central,Office Supplies,2025-04-28,44700.0
+Central,Office Supplies,2025-05-05,44900.0
+Central,Office Supplies,2025-05-12,45000.0
+Central,Office Supplies,2025-05-19,45200.0
+Central,Office Supplies,2025-05-26,45400.0
+Central,Office Supplies,2025-06-02,45500.0
+Central,Office Supplies,2025-06-09,45700.0
+Central,Office Supplies,2025-06-16,45900.0
+Central,Office Supplies,2025-06-23,46000.0
+Central,Office Supplies,2025-06-30,46200.0
+Central,Office Supplies,2025-07-07,46400.0
+Central,Office Supplies,2025-07-14,46500.0
+Central,Office Supplies,2025-07-21,46700.0
+Central,Office Supplies,2025-07-28,46900.0
+Central,Office Supplies,2025-08-04,47000.0
+Central,Office Supplies,2025-08-11,47200.0
+Central,Office Supplies,2025-08-18,47400.0
+Central,Office Supplies,2025-08-25,47500.0
+Central,Office Supplies,2025-09-01,47700.0
+Central,Office Supplies,2025-09-08,47900.0
+Central,Office Supplies,2025-09-15,48000.0
+Central,Office Supplies,2025-09-22,48200.0
+Central,Office Supplies,2025-09-29,48400.0
+Central,Office Supplies,2025-10-06,48600.0
+Central,Office Supplies,2025-10-13,48700.0
+Central,Office Supplies,2025-10-20,48900.0
+Central,Office Supplies,2025-10-27,49100.0
+Central,Office Supplies,2025-11-03,49200.0
+Central,Office Supplies,2025-11-10,49400.0
+Central,Office Supplies,2025-11-17,49600.0
+Central,Office Supplies,2025-11-24,49700.0
+Central,Office Supplies,2025-12-01,49900.0
+Central,Office Supplies,2025-12-08,67600.0
+Central,Office Supplies,2025-12-15,67800.0
+Central,Office Supplies,2025-12-22,68000.0
+Central,Office Supplies,2025-12-29,68300.0
+North-East,Electronics,2025-01-06,185000.0
+North-East,Electronics,2025-01-13,185700.0
+North-East,Electronics,2025-01-20,186500.0
+North-East,Electronics,2025-01-27,187200.0
+North-East,Electronics,2025-02-03,188000.0
+North-East,Electronics,2025-02-10,188700.0
+North-East,Electronics,2025-02-17,189400.0
+North-East,Electronics,2025-02-24,190200.0
+North-East,Electronics,2025-03-03,190900.0
+North-East,Electronics,2025-03-10,191700.0
+North-East,Electronics,2025-03-17,192400.0
+North-East,Electronics,2025-03-24,193100.0
+North-East,Electronics,2025-03-31,193900.0
+North-East,Electronics,2025-04-07,194600.0
+North-East,Electronics,2025-04-14,195400.0
+North-East,Electronics,2025-04-21,196100.0
+North-East,Electronics,2025-04-28,196800.0
+North-East,Electronics,2025-05-05,197600.0
+North-East,Electronics,2025-05-12,198300.0
+North-East,Electronics,2025-05-19,199100.0
+North-East,Electronics,2025-05-26,199800.0
+North-East,Electronics,2025-06-02,200500.0
+North-East,Electronics,2025-06-09,201300.0
+North-East,Electronics,2025-06-16,202000.0
+North-East,Electronics,2025-06-23,202800.0
+North-East,Electronics,2025-06-30,203500.0
+North-East,Electronics,2025-07-07,204200.0
+North-East,Electronics,2025-07-14,205000.0
+North-East,Electronics,2025-07-21,205700.0
+North-East,Electronics,2025-07-28,206500.0
+North-East,Electronics,2025-08-04,207200.0
+North-East,Electronics,2025-08-11,207900.0
+North-East,Electronics,2025-08-18,208700.0
+North-East,Electronics,2025-08-25,209400.0
+North-East,Electronics,2025-09-01,210200.0
+North-East,Electronics,2025-09-08,210900.0
+North-East,Electronics,2025-09-15,211600.0
+North-East,Electronics,2025-09-22,212400.0
+North-East,Electronics,2025-09-29,213100.0
+North-East,Electronics,2025-10-06,213900.0
+North-East,Electronics,2025-10-13,214600.0
+North-East,Electronics,2025-10-20,215300.0
+North-East,Electronics,2025-10-27,216100.0
+North-East,Electronics,2025-11-03,216800.0
+North-East,Electronics,2025-11-10,217600.0
+North-East,Electronics,2025-11-17,218300.0
+North-East,Electronics,2025-11-24,219000.0
+North-East,Electronics,2025-12-01,219800.0
+North-East,Electronics,2025-12-08,297700.0
+North-East,Electronics,2025-12-15,298700.0
+North-East,Electronics,2025-12-22,299700.0
+North-East,Electronics,2025-12-29,300700.0
+North-East,Home & Kitchen,2025-01-06,96000.0
+North-East,Home & Kitchen,2025-01-13,96400.0
+North-East,Home & Kitchen,2025-01-20,96800.0
+North-East,Home & Kitchen,2025-01-27,97200.0
+North-East,Home & Kitchen,2025-02-03,97500.0
+North-East,Home & Kitchen,2025-02-10,97900.0
+North-East,Home & Kitchen,2025-02-17,98300.0
+North-East,Home & Kitchen,2025-02-24,98700.0
+North-East,Home & Kitchen,2025-03-03,99100.0
+North-East,Home & Kitchen,2025-03-10,99500.0
+North-East,Home & Kitchen,2025-03-17,99800.0
+North-East,Home & Kitchen,2025-03-24,100200.0
+North-East,Home & Kitchen,2025-03-31,100600.0
+North-East,Home & Kitchen,2025-04-07,101000.0
+North-East,Home & Kitchen,2025-04-14,101400.0
+North-East,Home & Kitchen,2025-04-21,101800.0
+North-East,Home & Kitchen,2025-04-28,102100.0
+North-East,Home & Kitchen,2025-05-05,102500.0
+North-East,Home & Kitchen,2025-05-12,102900.0
+North-East,Home & Kitchen,2025-05-19,103300.0
+North-East,Home & Kitchen,2025-05-26,103700.0
+North-East,Home & Kitchen,2025-06-02,104100.0
+North-East,Home & Kitchen,2025-06-09,104400.0
+North-East,Home & Kitchen,2025-06-16,104800.0
+North-East,Home & Kitchen,2025-06-23,105200.0
+North-East,Home & Kitchen,2025-06-30,105600.0
+North-East,Home & Kitchen,2025-07-07,106000.0
+North-East,Home & Kitchen,2025-07-14,106400.0
+North-East,Home & Kitchen,2025-07-21,106800.0
+North-East,Home & Kitchen,2025-07-28,107100.0
+North-East,Home & Kitchen,2025-08-04,107500.0
+North-East,Home & Kitchen,2025-08-11,107900.0
+North-East,Home & Kitchen,2025-08-18,108300.0
+North-East,Home & Kitchen,2025-08-25,108700.0
+North-East,Home & Kitchen,2025-09-01,109100.0
+North-East,Home & Kitchen,2025-09-08,109400.0
+North-East,Home & Kitchen,2025-09-15,109800.0
+North-East,Home & Kitchen,2025-09-22,110200.0
+North-East,Home & Kitchen,2025-09-29,110600.0
+North-East,Home & Kitchen,2025-10-06,111000.0
+North-East,Home & Kitchen,2025-10-13,111400.0
+North-East,Home & Kitchen,2025-10-20,111700.0
+North-East,Home & Kitchen,2025-10-27,112100.0
+North-East,Home & Kitchen,2025-11-03,112500.0
+North-East,Home & Kitchen,2025-11-10,112900.0
+North-East,Home & Kitchen,2025-11-17,113300.0
+North-East,Home & Kitchen,2025-11-24,113700.0
+North-East,Home & Kitchen,2025-12-01,114000.0
+North-East,Home & Kitchen,2025-12-08,154500.0
+North-East,Home & Kitchen,2025-12-15,155000.0
+North-East,Home & Kitchen,2025-12-22,155500.0
+North-East,Home & Kitchen,2025-12-29,156000.0
+North-East,Apparel,2025-01-06,74000.0
+North-East,Apparel,2025-01-13,74300.0
+North-East,Apparel,2025-01-20,74600.0
+North-East,Apparel,2025-01-27,74900.0
+North-East,Apparel,2025-02-03,75200.0
+North-East,Apparel,2025-02-10,75500.0
+North-East,Apparel,2025-02-17,75800.0
+North-East,Apparel,2025-02-24,76100.0
+North-East,Apparel,2025-03-03,76400.0
+North-East,Apparel,2025-03-10,76700.0
+North-East,Apparel,2025-03-17,77000.0
+North-East,Apparel,2025-03-24,77300.0
+North-East,Apparel,2025-03-31,77600.0
+North-East,Apparel,2025-04-07,77800.0
+North-East,Apparel,2025-04-14,78100.0
+North-East,Apparel,2025-04-21,78400.0
+North-East,Apparel,2025-04-28,78700.0
+North-East,Apparel,2025-05-05,79000.0
+North-East,Apparel,2025-05-12,79300.0
+North-East,Apparel,2025-05-19,79600.0
+North-East,Apparel,2025-05-26,79900.0
+North-East,Apparel,2025-06-02,80200.0
+North-East,Apparel,2025-06-09,80500.0
+North-East,Apparel,2025-06-16,80800.0
+North-East,Apparel,2025-06-23,81100.0
+North-East,Apparel,2025-06-30,81400.0
+North-East,Apparel,2025-07-07,81700.0
+North-East,Apparel,2025-07-14,82000.0
+North-East,Apparel,2025-07-21,82300.0
+North-East,Apparel,2025-07-28,82600.0
+North-East,Apparel,2025-08-04,82900.0
+North-East,Apparel,2025-08-11,83200.0
+North-East,Apparel,2025-08-18,83500.0
+North-East,Apparel,2025-08-25,83800.0
+North-East,Apparel,2025-09-01,84100.0
+North-East,Apparel,2025-09-08,84400.0
+North-East,Apparel,2025-09-15,84700.0
+North-East,Apparel,2025-09-22,85000.0
+North-East,Apparel,2025-09-29,85200.0
+North-East,Apparel,2025-10-06,85500.0
+North-East,Apparel,2025-10-13,85800.0
+North-East,Apparel,2025-10-20,86100.0
+North-East,Apparel,2025-10-27,86400.0
+North-East,Apparel,2025-11-03,86700.0
+North-East,Apparel,2025-11-10,87000.0
+North-East,Apparel,2025-11-17,87300.0
+North-East,Apparel,2025-11-24,87600.0
+North-East,Apparel,2025-12-01,87900.0
+North-East,Apparel,2025-12-08,119100.0
+North-East,Apparel,2025-12-15,119500.0
+North-East,Apparel,2025-12-22,119900.0
+North-East,Apparel,2025-12-29,120300.0
+North-East,Sports & Fitness,2025-01-06,61000.0
+North-East,Sports & Fitness,2025-01-13,61200.0
+North-East,Sports & Fitness,2025-01-20,61500.0
+North-East,Sports & Fitness,2025-01-27,61700.0
+North-East,Sports & Fitness,2025-02-03,62000.0
+North-East,Sports & Fitness,2025-02-10,62200.0
+North-East,Sports & Fitness,2025-02-17,62500.0
+North-East,Sports & Fitness,2025-02-24,62700.0
+North-East,Sports & Fitness,2025-03-03,63000.0
+North-East,Sports & Fitness,2025-03-10,63200.0
+North-East,Sports & Fitness,2025-03-17,63400.0
+North-East,Sports & Fitness,2025-03-24,63700.0
+North-East,Sports & Fitness,2025-03-31,63900.0
+North-East,Sports & Fitness,2025-04-07,64200.0
+North-East,Sports & Fitness,2025-04-14,64400.0
+North-East,Sports & Fitness,2025-04-21,64700.0
+North-East,Sports & Fitness,2025-04-28,64900.0
+North-East,Sports & Fitness,2025-05-05,65100.0
+North-East,Sports & Fitness,2025-05-12,65400.0
+North-East,Sports & Fitness,2025-05-19,65600.0
+North-East,Sports & Fitness,2025-05-26,65900.0
+North-East,Sports & Fitness,2025-06-02,66100.0
+North-East,Sports & Fitness,2025-06-09,66400.0
+North-East,Sports & Fitness,2025-06-16,66600.0
+North-East,Sports & Fitness,2025-06-23,66900.0
+North-East,Sports & Fitness,2025-06-30,67100.0
+North-East,Sports & Fitness,2025-07-07,67300.0
+North-East,Sports & Fitness,2025-07-14,67600.0
+North-East,Sports & Fitness,2025-07-21,67800.0
+North-East,Sports & Fitness,2025-07-28,68100.0
+North-East,Sports & Fitness,2025-08-04,68300.0
+North-East,Sports & Fitness,2025-08-11,68600.0
+North-East,Sports & Fitness,2025-08-18,68800.0
+North-East,Sports & Fitness,2025-08-25,69100.0
+North-East,Sports & Fitness,2025-09-01,69300.0
+North-East,Sports & Fitness,2025-09-08,69500.0
+North-East,Sports & Fitness,2025-09-15,69800.0
+North-East,Sports & Fitness,2025-09-22,70000.0
+North-East,Sports & Fitness,2025-09-29,70300.0
+North-East,Sports & Fitness,2025-10-06,70500.0
+North-East,Sports & Fitness,2025-10-13,70800.0
+North-East,Sports & Fitness,2025-10-20,71000.0
+North-East,Sports & Fitness,2025-10-27,71200.0
+North-East,Sports & Fitness,2025-11-03,71500.0
+North-East,Sports & Fitness,2025-11-10,71700.0
+North-East,Sports & Fitness,2025-11-17,72000.0
+North-East,Sports & Fitness,2025-11-24,72200.0
+North-East,Sports & Fitness,2025-12-01,72500.0
+North-East,Sports & Fitness,2025-12-08,98200.0
+North-East,Sports & Fitness,2025-12-15,98500.0
+North-East,Sports & Fitness,2025-12-22,98800.0
+North-East,Sports & Fitness,2025-12-29,99100.0
+North-East,Office Supplies,2025-01-06,42000.0
+North-East,Office Supplies,2025-01-13,42200.0
+North-East,Office Supplies,2025-01-20,42300.0
+North-East,Office Supplies,2025-01-27,42500.0
+North-East,Office Supplies,2025-02-03,42700.0
+North-East,Office Supplies,2025-02-10,42800.0
+North-East,Office Supplies,2025-02-17,43000.0
+North-East,Office Supplies,2025-02-24,43200.0
+North-East,Office Supplies,2025-03-03,43300.0
+North-East,Office Supplies,2025-03-10,43500.0
+North-East,Office Supplies,2025-03-17,43700.0
+North-East,Office Supplies,2025-03-24,43800.0
+North-East,Office Supplies,2025-03-31,44000.0
+North-East,Office Supplies,2025-04-07,44200.0
+North-East,Office Supplies,2025-04-14,44400.0
+North-East,Office Supplies,2025-04-21,44500.0
+North-East,Office Supplies,2025-04-28,44700.0
+North-East,Office Supplies,2025-05-05,44900.0
+North-East,Office Supplies,2025-05-12,45000.0
+North-East,Office Supplies,2025-05-19,45200.0
+North-East,Office Supplies,2025-05-26,45400.0
+North-East,Office Supplies,2025-06-02,45500.0
+North-East,Office Supplies,2025-06-09,45700.0
+North-East,Office Supplies,2025-06-16,45900.0
+North-East,Office Supplies,2025-06-23,46000.0
+North-East,Office Supplies,2025-06-30,46200.0
+North-East,Office Supplies,2025-07-07,46400.0
+North-East,Office Supplies,2025-07-14,46500.0
+North-East,Office Supplies,2025-07-21,46700.0
+North-East,Office Supplies,2025-07-28,46900.0
+North-East,Office Supplies,2025-08-04,47000.0
+North-East,Office Supplies,2025-08-11,47200.0
+North-East,Office Supplies,2025-08-18,47400.0
+North-East,Office Supplies,2025-08-25,47500.0
+North-East,Office Supplies,2025-09-01,47700.0
+North-East,Office Supplies,2025-09-08,47900.0
+North-East,Office Supplies,2025-09-15,48000.0
+North-East,Office Supplies,2025-09-22,48200.0
+North-East,Office Supplies,2025-09-29,48400.0
+North-East,Office Supplies,2025-10-06,48600.0
+North-East,Office Supplies,2025-10-13,48700.0
+North-East,Office Supplies,2025-10-20,48900.0
+North-East,Office Supplies,2025-10-27,49100.0
+North-East,Office Supplies,2025-11-03,49200.0
+North-East,Office Supplies,2025-11-10,49400.0
+North-East,Office Supplies,2025-11-17,49600.0
+North-East,Office Supplies,2025-11-24,49700.0
+North-East,Office Supplies,2025-12-01,49900.0
+North-East,Office Supplies,2025-12-08,67600.0
+North-East,Office Supplies,2025-12-15,67800.0
+North-East,Office Supplies,2025-12-22,68000.0
+North-East,Office Supplies,2025-12-29,68300.0
+North-West,Electronics,2025-01-06,185000.0
+North-West,Electronics,2025-01-13,185700.0
+North-West,Electronics,2025-01-20,186500.0
+North-West,Electronics,2025-01-27,187200.0
+North-West,Electronics,2025-02-03,188000.0
+North-West,Electronics,2025-02-10,188700.0
+North-West,Electronics,2025-02-17,189400.0
+North-West,Electronics,2025-02-24,190200.0
+North-West,Electronics,2025-03-03,190900.0
+North-West,Electronics,2025-03-10,191700.0
+North-West,Electronics,2025-03-17,192400.0
+North-West,Electronics,2025-03-24,193100.0
+North-West,Electronics,2025-03-31,193900.0
+North-West,Electronics,2025-04-07,194600.0
+North-West,Electronics,2025-04-14,195400.0
+North-West,Electronics,2025-04-21,196100.0
+North-West,Electronics,2025-04-28,196800.0
+North-West,Electronics,2025-05-05,197600.0
+North-West,Electronics,2025-05-12,198300.0
+North-West,Electronics,2025-05-19,199100.0
+North-West,Electronics,2025-05-26,199800.0
+North-West,Electronics,2025-06-02,200500.0
+North-West,Electronics,2025-06-09,201300.0
+North-West,Electronics,2025-06-16,202000.0
+North-West,Electronics,2025-06-23,202800.0
+North-West,Electronics,2025-06-30,203500.0
+North-West,Electronics,2025-07-07,204200.0
+North-West,Electronics,2025-07-14,205000.0
+North-West,Electronics,2025-07-21,205700.0
+North-West,Electronics,2025-07-28,206500.0
+North-West,Electronics,2025-08-04,207200.0
+North-West,Electronics,2025-08-11,207900.0
+North-West,Electronics,2025-08-18,208700.0
+North-West,Electronics,2025-08-25,209400.0
+North-West,Electronics,2025-09-01,210200.0
+North-West,Electronics,2025-09-08,210900.0
+North-West,Electronics,2025-09-15,211600.0
+North-West,Electronics,2025-09-22,212400.0
+North-West,Electronics,2025-09-29,213100.0
+North-West,Electronics,2025-10-06,213900.0
+North-West,Electronics,2025-10-13,214600.0
+North-West,Electronics,2025-10-20,215300.0
+North-West,Electronics,2025-10-27,216100.0
+North-West,Electronics,2025-11-03,216800.0
+North-West,Electronics,2025-11-10,217600.0
+North-West,Electronics,2025-11-17,218300.0
+North-West,Electronics,2025-11-24,219000.0
+North-West,Electronics,2025-12-01,219800.0
+North-West,Electronics,2025-12-08,297700.0
+North-West,Electronics,2025-12-15,298700.0
+North-West,Electronics,2025-12-22,299700.0
+North-West,Electronics,2025-12-29,300700.0
+North-West,Home & Kitchen,2025-01-06,96000.0
+North-West,Home & Kitchen,2025-01-13,96400.0
+North-West,Home & Kitchen,2025-01-20,96800.0
+North-West,Home & Kitchen,2025-01-27,97200.0
+North-West,Home & Kitchen,2025-02-03,97500.0
+North-West,Home & Kitchen,2025-02-10,97900.0
+North-West,Home & Kitchen,2025-02-17,98300.0
+North-West,Home & Kitchen,2025-02-24,98700.0
+North-West,Home & Kitchen,2025-03-03,99100.0
+North-West,Home & Kitchen,2025-03-10,99500.0
+North-West,Home & Kitchen,2025-03-17,99800.0
+North-West,Home & Kitchen,2025-03-24,100200.0
+North-West,Home & Kitchen,2025-03-31,100600.0
+North-West,Home & Kitchen,2025-04-07,101000.0
+North-West,Home & Kitchen,2025-04-14,101400.0
+North-West,Home & Kitchen,2025-04-21,101800.0
+North-West,Home & Kitchen,2025-04-28,102100.0
+North-West,Home & Kitchen,2025-05-05,102500.0
+North-West,Home & Kitchen,2025-05-12,102900.0
+North-West,Home & Kitchen,2025-05-19,103300.0
+North-West,Home & Kitchen,2025-05-26,103700.0
+North-West,Home & Kitchen,2025-06-02,104100.0
+North-West,Home & Kitchen,2025-06-09,104400.0
+North-West,Home & Kitchen,2025-06-16,104800.0
+North-West,Home & Kitchen,2025-06-23,105200.0
+North-West,Home & Kitchen,2025-06-30,105600.0
+North-West,Home & Kitchen,2025-07-07,106000.0
+North-West,Home & Kitchen,2025-07-14,106400.0
+North-West,Home & Kitchen,2025-07-21,106800.0
+North-West,Home & Kitchen,2025-07-28,107100.0
+North-West,Home & Kitchen,2025-08-04,107500.0
+North-West,Home & Kitchen,2025-08-11,107900.0
+North-West,Home & Kitchen,2025-08-18,108300.0
+North-West,Home & Kitchen,2025-08-25,108700.0
+North-West,Home & Kitchen,2025-09-01,109100.0
+North-West,Home & Kitchen,2025-09-08,109400.0
+North-West,Home & Kitchen,2025-09-15,109800.0
+North-West,Home & Kitchen,2025-09-22,110200.0
+North-West,Home & Kitchen,2025-09-29,110600.0
+North-West,Home & Kitchen,2025-10-06,111000.0
+North-West,Home & Kitchen,2025-10-13,111400.0
+North-West,Home & Kitchen,2025-10-20,111700.0
+North-West,Home & Kitchen,2025-10-27,112100.0
+North-West,Home & Kitchen,2025-11-03,112500.0
+North-West,Home & Kitchen,2025-11-10,112900.0
+North-West,Home & Kitchen,2025-11-17,113300.0
+North-West,Home & Kitchen,2025-11-24,113700.0
+North-West,Home & Kitchen,2025-12-01,114000.0
+North-West,Home & Kitchen,2025-12-08,154500.0
+North-West,Home & Kitchen,2025-12-15,155000.0
+North-West,Home & Kitchen,2025-12-22,155500.0
+North-West,Home & Kitchen,2025-12-29,156000.0
+North-West,Apparel,2025-01-06,74000.0
+North-West,Apparel,2025-01-13,74300.0
+North-West,Apparel,2025-01-20,74600.0
+North-West,Apparel,2025-01-27,74900.0
+North-West,Apparel,2025-02-03,75200.0
+North-West,Apparel,2025-02-10,75500.0
+North-West,Apparel,2025-02-17,75800.0
+North-West,Apparel,2025-02-24,76100.0
+North-West,Apparel,2025-03-03,76400.0
+North-West,Apparel,2025-03-10,76700.0
+North-West,Apparel,2025-03-17,77000.0
+North-West,Apparel,2025-03-24,77300.0
+North-West,Apparel,2025-03-31,77600.0
+North-West,Apparel,2025-04-07,77800.0
+North-West,Apparel,2025-04-14,78100.0
+North-West,Apparel,2025-04-21,78400.0
+North-West,Apparel,2025-04-28,78700.0
+North-West,Apparel,2025-05-05,79000.0
+North-West,Apparel,2025-05-12,79300.0
+North-West,Apparel,2025-05-19,79600.0
+North-West,Apparel,2025-05-26,79900.0
+North-West,Apparel,2025-06-02,80200.0
+North-West,Apparel,2025-06-09,80500.0
+North-West,Apparel,2025-06-16,80800.0
+North-West,Apparel,2025-06-23,81100.0
+North-West,Apparel,2025-06-30,81400.0
+North-West,Apparel,2025-07-07,81700.0
+North-West,Apparel,2025-07-14,82000.0
+North-West,Apparel,2025-07-21,82300.0
+North-West,Apparel,2025-07-28,82600.0
+North-West,Apparel,2025-08-04,82900.0
+North-West,Apparel,2025-08-11,83200.0
+North-West,Apparel,2025-08-18,83500.0
+North-West,Apparel,2025-08-25,83800.0
+North-West,Apparel,2025-09-01,84100.0
+North-West,Apparel,2025-09-08,84400.0
+North-West,Apparel,2025-09-15,84700.0
+North-West,Apparel,2025-09-22,85000.0
+North-West,Apparel,2025-09-29,85200.0
+North-West,Apparel,2025-10-06,85500.0
+North-West,Apparel,2025-10-13,85800.0
+North-West,Apparel,2025-10-20,86100.0
+North-West,Apparel,2025-10-27,86400.0
+North-West,Apparel,2025-11-03,86700.0
+North-West,Apparel,2025-11-10,87000.0
+North-West,Apparel,2025-11-17,87300.0
+North-West,Apparel,2025-11-24,87600.0
+North-West,Apparel,2025-12-01,87900.0
+North-West,Apparel,2025-12-08,119100.0
+North-West,Apparel,2025-12-15,119500.0
+North-West,Apparel,2025-12-22,119900.0
+North-West,Apparel,2025-12-29,120300.0
+North-West,Sports & Fitness,2025-01-06,61000.0
+North-West,Sports & Fitness,2025-01-13,61200.0
+North-West,Sports & Fitness,2025-01-20,61500.0
+North-West,Sports & Fitness,2025-01-27,61700.0
+North-West,Sports & Fitness,2025-02-03,62000.0
+North-West,Sports & Fitness,2025-02-10,62200.0
+North-West,Sports & Fitness,2025-02-17,62500.0
+North-West,Sports & Fitness,2025-02-24,62700.0
+North-West,Sports & Fitness,2025-03-03,63000.0
+North-West,Sports & Fitness,2025-03-10,63200.0
+North-West,Sports & Fitness,2025-03-17,63400.0
+North-West,Sports & Fitness,2025-03-24,63700.0
+North-West,Sports & Fitness,2025-03-31,63900.0
+North-West,Sports & Fitness,2025-04-07,64200.0
+North-West,Sports & Fitness,2025-04-14,64400.0
+North-West,Sports & Fitness,2025-04-21,64700.0
+North-West,Sports & Fitness,2025-04-28,64900.0
+North-West,Sports & Fitness,2025-05-05,65100.0
+North-West,Sports & Fitness,2025-05-12,65400.0
+North-West,Sports & Fitness,2025-05-19,65600.0
+North-West,Sports & Fitness,2025-05-26,65900.0
+North-West,Sports & Fitness,2025-06-02,66100.0
+North-West,Sports & Fitness,2025-06-09,66400.0
+North-West,Sports & Fitness,2025-06-16,66600.0
+North-West,Sports & Fitness,2025-06-23,66900.0
+North-West,Sports & Fitness,2025-06-30,67100.0
+North-West,Sports & Fitness,2025-07-07,67300.0
+North-West,Sports & Fitness,2025-07-14,67600.0
+North-West,Sports & Fitness,2025-07-21,67800.0
+North-West,Sports & Fitness,2025-07-28,68100.0
+North-West,Sports & Fitness,2025-08-04,68300.0
+North-West,Sports & Fitness,2025-08-11,68600.0
+North-West,Sports & Fitness,2025-08-18,68800.0
+North-West,Sports & Fitness,2025-08-25,69100.0
+North-West,Sports & Fitness,2025-09-01,69300.0
+North-West,Sports & Fitness,2025-09-08,69500.0
+North-West,Sports & Fitness,2025-09-15,69800.0
+North-West,Sports & Fitness,2025-09-22,70000.0
+North-West,Sports & Fitness,2025-09-29,70300.0
+North-West,Sports & Fitness,2025-10-06,70500.0
+North-West,Sports & Fitness,2025-10-13,70800.0
+North-West,Sports & Fitness,2025-10-20,71000.0
+North-West,Sports & Fitness,2025-10-27,71200.0
+North-West,Sports & Fitness,2025-11-03,71500.0
+North-West,Sports & Fitness,2025-11-10,71700.0
+North-West,Sports & Fitness,2025-11-17,72000.0
+North-West,Sports & Fitness,2025-11-24,72200.0
+North-West,Sports & Fitness,2025-12-01,72500.0
+North-West,Sports & Fitness,2025-12-08,98200.0
+North-West,Sports & Fitness,2025-12-15,98500.0
+North-West,Sports & Fitness,2025-12-22,98800.0
+North-West,Sports & Fitness,2025-12-29,99100.0
+North-West,Office Supplies,2025-01-06,42000.0
+North-West,Office Supplies,2025-01-13,42200.0
+North-West,Office Supplies,2025-01-20,42300.0
+North-West,Office Supplies,2025-01-27,42500.0
+North-West,Office Supplies,2025-02-03,42700.0
+North-West,Office Supplies,2025-02-10,42800.0
+North-West,Office Supplies,2025-02-17,43000.0
+North-West,Office Supplies,2025-02-24,43200.0
+North-West,Office Supplies,2025-03-03,43300.0
+North-West,Office Supplies,2025-03-10,43500.0
+North-West,Office Supplies,2025-03-17,43700.0
+North-West,Office Supplies,2025-03-24,43800.0
+North-West,Office Supplies,2025-03-31,44000.0
+North-West,Office Supplies,2025-04-07,44200.0
+North-West,Office Supplies,2025-04-14,44400.0
+North-West,Office Supplies,2025-04-21,44500.0
+North-West,Office Supplies,2025-04-28,44700.0
+North-West,Office Supplies,2025-05-05,44900.0
+North-West,Office Supplies,2025-05-12,45000.0
+North-West,Office Supplies,2025-05-19,45200.0
+North-West,Office Supplies,2025-05-26,45400.0
+North-West,Office Supplies,2025-06-02,45500.0
+North-West,Office Supplies,2025-06-09,45700.0
+North-West,Office Supplies,2025-06-16,45900.0
+North-West,Office Supplies,2025-06-23,46000.0
+North-West,Office Supplies,2025-06-30,46200.0
+North-West,Office Supplies,2025-07-07,46400.0
+North-West,Office Supplies,2025-07-14,46500.0
+North-West,Office Supplies,2025-07-21,46700.0
+North-West,Office Supplies,2025-07-28,46900.0
+North-West,Office Supplies,2025-08-04,47000.0
+North-West,Office Supplies,2025-08-11,47200.0
+North-West,Office Supplies,2025-08-18,47400.0
+North-West,Office Supplies,2025-08-25,47500.0
+North-West,Office Supplies,2025-09-01,47700.0
+North-West,Office Supplies,2025-09-08,47900.0
+North-West,Office Supplies,2025-09-15,48000.0
+North-West,Office Supplies,2025-09-22,48200.0
+North-West,Office Supplies,2025-09-29,48400.0
+North-West,Office Supplies,2025-10-06,48600.0
+North-West,Office Supplies,2025-10-13,48700.0
+North-West,Office Supplies,2025-10-20,48900.0
+North-West,Office Supplies,2025-10-27,49100.0
+North-West,Office Supplies,2025-11-03,49200.0
+North-West,Office Supplies,2025-11-10,49400.0
+North-West,Office Supplies,2025-11-17,49600.0
+North-West,Office Supplies,2025-11-24,49700.0
+North-West,Office Supplies,2025-12-01,49900.0
+North-West,Office Supplies,2025-12-08,67600.0
+North-West,Office Supplies,2025-12-15,67800.0
+North-West,Office Supplies,2025-12-22,68000.0
+North-West,Office Supplies,2025-12-29,68300.0
+South-East,Electronics,2025-01-06,185000.0
+South-East,Electronics,2025-01-13,185700.0
+South-East,Electronics,2025-01-20,186500.0
+South-East,Electronics,2025-01-27,187200.0
+South-East,Electronics,2025-02-03,188000.0
+South-East,Electronics,2025-02-10,188700.0
+South-East,Electronics,2025-02-17,189400.0
+South-East,Electronics,2025-02-24,190200.0
+South-East,Electronics,2025-03-03,190900.0
+South-East,Electronics,2025-03-10,191700.0
+South-East,Electronics,2025-03-17,192400.0
+South-East,Electronics,2025-03-24,193100.0
+South-East,Electronics,2025-03-31,193900.0
+South-East,Electronics,2025-04-07,194600.0
+South-East,Electronics,2025-04-14,195400.0
+South-East,Electronics,2025-04-21,196100.0
+South-East,Electronics,2025-04-28,196800.0
+South-East,Electronics,2025-05-05,197600.0
+South-East,Electronics,2025-05-12,198300.0
+South-East,Electronics,2025-05-19,199100.0
+South-East,Electronics,2025-05-26,199800.0
+South-East,Electronics,2025-06-02,200500.0
+South-East,Electronics,2025-06-09,201300.0
+South-East,Electronics,2025-06-16,202000.0
+South-East,Electronics,2025-06-23,202800.0
+South-East,Electronics,2025-06-30,203500.0
+South-East,Electronics,2025-07-07,204200.0
+South-East,Electronics,2025-07-14,205000.0
+South-East,Electronics,2025-07-21,205700.0
+South-East,Electronics,2025-07-28,206500.0
+South-East,Electronics,2025-08-04,207200.0
+South-East,Electronics,2025-08-11,207900.0
+South-East,Electronics,2025-08-18,208700.0
+South-East,Electronics,2025-08-25,209400.0
+South-East,Electronics,2025-09-01,210200.0
+South-East,Electronics,2025-09-08,210900.0
+South-East,Electronics,2025-09-15,211600.0
+South-East,Electronics,2025-09-22,212400.0
+South-East,Electronics,2025-09-29,213100.0
+South-East,Electronics,2025-10-06,213900.0
+South-East,Electronics,2025-10-13,214600.0
+South-East,Electronics,2025-10-20,215300.0
+South-East,Electronics,2025-10-27,216100.0
+South-East,Electronics,2025-11-03,216800.0
+South-East,Electronics,2025-11-10,217600.0
+South-East,Electronics,2025-11-17,218300.0
+South-East,Electronics,2025-11-24,219000.0
+South-East,Electronics,2025-12-01,219800.0
+South-East,Electronics,2025-12-08,297700.0
+South-East,Electronics,2025-12-15,298700.0
+South-East,Electronics,2025-12-22,299700.0
+South-East,Electronics,2025-12-29,300700.0
+South-East,Home & Kitchen,2025-01-06,96000.0
+South-East,Home & Kitchen,2025-01-13,96400.0
+South-East,Home & Kitchen,2025-01-20,96800.0
+South-East,Home & Kitchen,2025-01-27,97200.0
+South-East,Home & Kitchen,2025-02-03,97500.0
+South-East,Home & Kitchen,2025-02-10,97900.0
+South-East,Home & Kitchen,2025-02-17,98300.0
+South-East,Home & Kitchen,2025-02-24,98700.0
+South-East,Home & Kitchen,2025-03-03,99100.0
+South-East,Home & Kitchen,2025-03-10,99500.0
+South-East,Home & Kitchen,2025-03-17,99800.0
+South-East,Home & Kitchen,2025-03-24,100200.0
+South-East,Home & Kitchen,2025-03-31,100600.0
+South-East,Home & Kitchen,2025-04-07,101000.0
+South-East,Home & Kitchen,2025-04-14,101400.0
+South-East,Home & Kitchen,2025-04-21,101800.0
+South-East,Home & Kitchen,2025-04-28,102100.0
+South-East,Home & Kitchen,2025-05-05,102500.0
+South-East,Home & Kitchen,2025-05-12,102900.0
+South-East,Home & Kitchen,2025-05-19,103300.0
+South-East,Home & Kitchen,2025-05-26,103700.0
+South-East,Home & Kitchen,2025-06-02,104100.0
+South-East,Home & Kitchen,2025-06-09,104400.0
+South-East,Home & Kitchen,2025-06-16,104800.0
+South-East,Home & Kitchen,2025-06-23,105200.0
+South-East,Home & Kitchen,2025-06-30,105600.0
+South-East,Home & Kitchen,2025-07-07,106000.0
+South-East,Home & Kitchen,2025-07-14,106400.0
+South-East,Home & Kitchen,2025-07-21,106800.0
+South-East,Home & Kitchen,2025-07-28,107100.0
+South-East,Home & Kitchen,2025-08-04,107500.0
+South-East,Home & Kitchen,2025-08-11,107900.0
+South-East,Home & Kitchen,2025-08-18,108300.0
+South-East,Home & Kitchen,2025-08-25,108700.0
+South-East,Home & Kitchen,2025-09-01,109100.0
+South-East,Home & Kitchen,2025-09-08,109400.0
+South-East,Home & Kitchen,2025-09-15,109800.0
+South-East,Home & Kitchen,2025-09-22,110200.0
+South-East,Home & Kitchen,2025-09-29,110600.0
+South-East,Home & Kitchen,2025-10-06,111000.0
+South-East,Home & Kitchen,2025-10-13,111400.0
+South-East,Home & Kitchen,2025-10-20,111700.0
+South-East,Home & Kitchen,2025-10-27,112100.0
+South-East,Home & Kitchen,2025-11-03,112500.0
+South-East,Home & Kitchen,2025-11-10,112900.0
+South-East,Home & Kitchen,2025-11-17,113300.0
+South-East,Home & Kitchen,2025-11-24,113700.0
+South-East,Home & Kitchen,2025-12-01,114000.0
+South-East,Home & Kitchen,2025-12-08,154500.0
+South-East,Home & Kitchen,2025-12-15,155000.0
+South-East,Home & Kitchen,2025-12-22,155500.0
+South-East,Home & Kitchen,2025-12-29,156000.0
+South-East,Apparel,2025-01-06,74000.0
+South-East,Apparel,2025-01-13,74300.0
+South-East,Apparel,2025-01-20,74600.0
+South-East,Apparel,2025-01-27,74900.0
+South-East,Apparel,2025-02-03,75200.0
+South-East,Apparel,2025-02-10,75500.0
+South-East,Apparel,2025-02-17,75800.0
+South-East,Apparel,2025-02-24,76100.0
+South-East,Apparel,2025-03-03,76400.0
+South-East,Apparel,2025-03-10,76700.0
+South-East,Apparel,2025-03-17,77000.0
+South-East,Apparel,2025-03-24,77300.0
+South-East,Apparel,2025-03-31,77600.0
+South-East,Apparel,2025-04-07,77800.0
+South-East,Apparel,2025-04-14,78100.0
+South-East,Apparel,2025-04-21,78400.0
+South-East,Apparel,2025-04-28,78700.0
+South-East,Apparel,2025-05-05,79000.0
+South-East,Apparel,2025-05-12,79300.0
+South-East,Apparel,2025-05-19,79600.0
+South-East,Apparel,2025-05-26,79900.0
+South-East,Apparel,2025-06-02,80200.0
+South-East,Apparel,2025-06-09,80500.0
+South-East,Apparel,2025-06-16,80800.0
+South-East,Apparel,2025-06-23,81100.0
+South-East,Apparel,2025-06-30,81400.0
+South-East,Apparel,2025-07-07,81700.0
+South-East,Apparel,2025-07-14,82000.0
+South-East,Apparel,2025-07-21,82300.0
+South-East,Apparel,2025-07-28,82600.0
+South-East,Apparel,2025-08-04,82900.0
+South-East,Apparel,2025-08-11,83200.0
+South-East,Apparel,2025-08-18,83500.0
+South-East,Apparel,2025-08-25,83800.0
+South-East,Apparel,2025-09-01,84100.0
+South-East,Apparel,2025-09-08,84400.0
+South-East,Apparel,2025-09-15,84700.0
+South-East,Apparel,2025-09-22,85000.0
+South-East,Apparel,2025-09-29,85200.0
+South-East,Apparel,2025-10-06,85500.0
+South-East,Apparel,2025-10-13,85800.0
+South-East,Apparel,2025-10-20,86100.0
+South-East,Apparel,2025-10-27,86400.0
+South-East,Apparel,2025-11-03,86700.0
+South-East,Apparel,2025-11-10,87000.0
+South-East,Apparel,2025-11-17,87300.0
+South-East,Apparel,2025-11-24,87600.0
+South-East,Apparel,2025-12-01,87900.0
+South-East,Apparel,2025-12-08,119100.0
+South-East,Apparel,2025-12-15,119500.0
+South-East,Apparel,2025-12-22,119900.0
+South-East,Apparel,2025-12-29,120300.0
+South-East,Sports & Fitness,2025-01-06,61000.0
+South-East,Sports & Fitness,2025-01-13,61200.0
+South-East,Sports & Fitness,2025-01-20,61500.0
+South-East,Sports & Fitness,2025-01-27,61700.0
+South-East,Sports & Fitness,2025-02-03,62000.0
+South-East,Sports & Fitness,2025-02-10,62200.0
+South-East,Sports & Fitness,2025-02-17,62500.0
+South-East,Sports & Fitness,2025-02-24,62700.0
+South-East,Sports & Fitness,2025-03-03,63000.0
+South-East,Sports & Fitness,2025-03-10,63200.0
+South-East,Sports & Fitness,2025-03-17,63400.0
+South-East,Sports & Fitness,2025-03-24,63700.0
+South-East,Sports & Fitness,2025-03-31,63900.0
+South-East,Sports & Fitness,2025-04-07,64200.0
+South-East,Sports & Fitness,2025-04-14,64400.0
+South-East,Sports & Fitness,2025-04-21,64700.0
+South-East,Sports & Fitness,2025-04-28,64900.0
+South-East,Sports & Fitness,2025-05-05,65100.0
+South-East,Sports & Fitness,2025-05-12,65400.0
+South-East,Sports & Fitness,2025-05-19,65600.0
+South-East,Sports & Fitness,2025-05-26,65900.0
+South-East,Sports & Fitness,2025-06-02,66100.0
+South-East,Sports & Fitness,2025-06-09,66400.0
+South-East,Sports & Fitness,2025-06-16,66600.0
+South-East,Sports & Fitness,2025-06-23,66900.0
+South-East,Sports & Fitness,2025-06-30,67100.0
+South-East,Sports & Fitness,2025-07-07,67300.0
+South-East,Sports & Fitness,2025-07-14,67600.0
+South-East,Sports & Fitness,2025-07-21,67800.0
+South-East,Sports & Fitness,2025-07-28,68100.0
+South-East,Sports & Fitness,2025-08-04,68300.0
+South-East,Sports & Fitness,2025-08-11,68600.0
+South-East,Sports & Fitness,2025-08-18,68800.0
+South-East,Sports & Fitness,2025-08-25,69100.0
+South-East,Sports & Fitness,2025-09-01,69300.0
+South-East,Sports & Fitness,2025-09-08,69500.0
+South-East,Sports & Fitness,2025-09-15,69800.0
+South-East,Sports & Fitness,2025-09-22,70000.0
+South-East,Sports & Fitness,2025-09-29,70300.0
+South-East,Sports & Fitness,2025-10-06,70500.0
+South-East,Sports & Fitness,2025-10-13,70800.0
+South-East,Sports & Fitness,2025-10-20,71000.0
+South-East,Sports & Fitness,2025-10-27,71200.0
+South-East,Sports & Fitness,2025-11-03,71500.0
+South-East,Sports & Fitness,2025-11-10,71700.0
+South-East,Sports & Fitness,2025-11-17,72000.0
+South-East,Sports & Fitness,2025-11-24,72200.0
+South-East,Sports & Fitness,2025-12-01,72500.0
+South-East,Sports & Fitness,2025-12-08,98200.0
+South-East,Sports & Fitness,2025-12-15,98500.0
+South-East,Sports & Fitness,2025-12-22,98800.0
+South-East,Sports & Fitness,2025-12-29,99100.0
+South-East,Office Supplies,2025-01-06,42000.0
+South-East,Office Supplies,2025-01-13,42200.0
+South-East,Office Supplies,2025-01-20,42300.0
+South-East,Office Supplies,2025-01-27,42500.0
+South-East,Office Supplies,2025-02-03,42700.0
+South-East,Office Supplies,2025-02-10,42800.0
+South-East,Office Supplies,2025-02-17,43000.0
+South-East,Office Supplies,2025-02-24,43200.0
+South-East,Office Supplies,2025-03-03,43300.0
+South-East,Office Supplies,2025-03-10,43500.0
+South-East,Office Supplies,2025-03-17,43700.0
+South-East,Office Supplies,2025-03-24,43800.0
+South-East,Office Supplies,2025-03-31,44000.0
+South-East,Office Supplies,2025-04-07,44200.0
+South-East,Office Supplies,2025-04-14,44400.0
+South-East,Office Supplies,2025-04-21,44500.0
+South-East,Office Supplies,2025-04-28,44700.0
+South-East,Office Supplies,2025-05-05,44900.0
+South-East,Office Supplies,2025-05-12,45000.0
+South-East,Office Supplies,2025-05-19,45200.0
+South-East,Office Supplies,2025-05-26,45400.0
+South-East,Office Supplies,2025-06-02,45500.0
+South-East,Office Supplies,2025-06-09,45700.0
+South-East,Office Supplies,2025-06-16,45900.0
+South-East,Office Supplies,2025-06-23,46000.0
+South-East,Office Supplies,2025-06-30,46200.0
+South-East,Office Supplies,2025-07-07,46400.0
+South-East,Office Supplies,2025-07-14,46500.0
+South-East,Office Supplies,2025-07-21,46700.0
+South-East,Office Supplies,2025-07-28,46900.0
+South-East,Office Supplies,2025-08-04,47000.0
+South-East,Office Supplies,2025-08-11,47200.0
+South-East,Office Supplies,2025-08-18,47400.0
+South-East,Office Supplies,2025-08-25,47500.0
+South-East,Office Supplies,2025-09-01,47700.0
+South-East,Office Supplies,2025-09-08,47900.0
+South-East,Office Supplies,2025-09-15,48000.0
+South-East,Office Supplies,2025-09-22,48200.0
+South-East,Office Supplies,2025-09-29,48400.0
+South-East,Office Supplies,2025-10-06,48600.0
+South-East,Office Supplies,2025-10-13,48700.0
+South-East,Office Supplies,2025-10-20,48900.0
+South-East,Office Supplies,2025-10-27,49100.0
+South-East,Office Supplies,2025-11-03,49200.0
+South-East,Office Supplies,2025-11-10,49400.0
+South-East,Office Supplies,2025-11-17,49600.0
+South-East,Office Supplies,2025-11-24,49700.0
+South-East,Office Supplies,2025-12-01,49900.0
+South-East,Office Supplies,2025-12-08,67600.0
+South-East,Office Supplies,2025-12-15,67800.0
+South-East,Office Supplies,2025-12-22,68000.0
+South-East,Office Supplies,2025-12-29,68300.0
+South-West,Electronics,2025-01-06,185000.0
+South-West,Electronics,2025-01-13,185700.0
+South-West,Electronics,2025-01-20,186500.0
+South-West,Electronics,2025-01-27,187200.0
+South-West,Electronics,2025-02-03,188000.0
+South-West,Electronics,2025-02-10,188700.0
+South-West,Electronics,2025-02-17,189400.0
+South-West,Electronics,2025-02-24,190200.0
+South-West,Electronics,2025-03-03,190900.0
+South-West,Electronics,2025-03-10,191700.0
+South-West,Electronics,2025-03-17,192400.0
+South-West,Electronics,2025-03-24,193100.0
+South-West,Electronics,2025-03-31,193900.0
+South-West,Electronics,2025-04-07,194600.0
+South-West,Electronics,2025-04-14,195400.0
+South-West,Electronics,2025-04-21,196100.0
+South-West,Electronics,2025-04-28,196800.0
+South-West,Electronics,2025-05-05,197600.0
+South-West,Electronics,2025-05-12,198300.0
+South-West,Electronics,2025-05-19,199100.0
+South-West,Electronics,2025-05-26,199800.0
+South-West,Electronics,2025-06-02,200500.0
+South-West,Electronics,2025-06-09,201300.0
+South-West,Electronics,2025-06-16,202000.0
+South-West,Electronics,2025-06-23,202800.0
+South-West,Electronics,2025-06-30,203500.0
+South-West,Electronics,2025-07-07,204200.0
+South-West,Electronics,2025-07-14,205000.0
+South-West,Electronics,2025-07-21,205700.0
+South-West,Electronics,2025-07-28,206500.0
+South-West,Electronics,2025-08-04,207200.0
+South-West,Electronics,2025-08-11,207900.0
+South-West,Electronics,2025-08-18,208700.0
+South-West,Electronics,2025-08-25,209400.0
+South-West,Electronics,2025-09-01,210200.0
+South-West,Electronics,2025-09-08,210900.0
+South-West,Electronics,2025-09-15,211600.0
+South-West,Electronics,2025-09-22,212400.0
+South-West,Electronics,2025-09-29,213100.0
+South-West,Electronics,2025-10-06,213900.0
+South-West,Electronics,2025-10-13,214600.0
+South-West,Electronics,2025-10-20,215300.0
+South-West,Electronics,2025-10-27,216100.0
+South-West,Electronics,2025-11-03,216800.0
+South-West,Electronics,2025-11-10,217600.0
+South-West,Electronics,2025-11-17,218300.0
+South-West,Electronics,2025-11-24,219000.0
+South-West,Electronics,2025-12-01,219800.0
+South-West,Electronics,2025-12-08,297700.0
+South-West,Electronics,2025-12-15,298700.0
+South-West,Electronics,2025-12-22,299700.0
+South-West,Electronics,2025-12-29,300700.0
+South-West,Home & Kitchen,2025-01-06,96000.0
+South-West,Home & Kitchen,2025-01-13,96400.0
+South-West,Home & Kitchen,2025-01-20,96800.0
+South-West,Home & Kitchen,2025-01-27,97200.0
+South-West,Home & Kitchen,2025-02-03,97500.0
+South-West,Home & Kitchen,2025-02-10,97900.0
+South-West,Home & Kitchen,2025-02-17,98300.0
+South-West,Home & Kitchen,2025-02-24,98700.0
+South-West,Home & Kitchen,2025-03-03,99100.0
+South-West,Home & Kitchen,2025-03-10,99500.0
+South-West,Home & Kitchen,2025-03-17,99800.0
+South-West,Home & Kitchen,2025-03-24,100200.0
+South-West,Home & Kitchen,2025-03-31,100600.0
+South-West,Home & Kitchen,2025-04-07,101000.0
+South-West,Home & Kitchen,2025-04-14,101400.0
+South-West,Home & Kitchen,2025-04-21,101800.0
+South-West,Home & Kitchen,2025-04-28,102100.0
+South-West,Home & Kitchen,2025-05-05,102500.0
+South-West,Home & Kitchen,2025-05-12,102900.0
+South-West,Home & Kitchen,2025-05-19,103300.0
+South-West,Home & Kitchen,2025-05-26,103700.0
+South-West,Home & Kitchen,2025-06-02,104100.0
+South-West,Home & Kitchen,2025-06-09,104400.0
+South-West,Home & Kitchen,2025-06-16,104800.0
+South-West,Home & Kitchen,2025-06-23,105200.0
+South-West,Home & Kitchen,2025-06-30,105600.0
+South-West,Home & Kitchen,2025-07-07,106000.0
+South-West,Home & Kitchen,2025-07-14,106400.0
+South-West,Home & Kitchen,2025-07-21,106800.0
+South-West,Home & Kitchen,2025-07-28,107100.0
+South-West,Home & Kitchen,2025-08-04,107500.0
+South-West,Home & Kitchen,2025-08-11,107900.0
+South-West,Home & Kitchen,2025-08-18,108300.0
+South-West,Home & Kitchen,2025-08-25,108700.0
+South-West,Home & Kitchen,2025-09-01,109100.0
+South-West,Home & Kitchen,2025-09-08,109400.0
+South-West,Home & Kitchen,2025-09-15,109800.0
+South-West,Home & Kitchen,2025-09-22,110200.0
+South-West,Home & Kitchen,2025-09-29,110600.0
+South-West,Home & Kitchen,2025-10-06,111000.0
+South-West,Home & Kitchen,2025-10-13,111400.0
+South-West,Home & Kitchen,2025-10-20,111700.0
+South-West,Home & Kitchen,2025-10-27,112100.0
+South-West,Home & Kitchen,2025-11-03,112500.0
+South-West,Home & Kitchen,2025-11-10,112900.0
+South-West,Home & Kitchen,2025-11-17,113300.0
+South-West,Home & Kitchen,2025-11-24,113700.0
+South-West,Home & Kitchen,2025-12-01,114000.0
+South-West,Home & Kitchen,2025-12-08,154500.0
+South-West,Home & Kitchen,2025-12-15,155000.0
+South-West,Home & Kitchen,2025-12-22,155500.0
+South-West,Home & Kitchen,2025-12-29,156000.0
+South-West,Apparel,2025-01-06,74000.0
+South-West,Apparel,2025-01-13,74300.0
+South-West,Apparel,2025-01-20,74600.0
+South-West,Apparel,2025-01-27,74900.0
+South-West,Apparel,2025-02-03,75200.0
+South-West,Apparel,2025-02-10,75500.0
+South-West,Apparel,2025-02-17,75800.0
+South-West,Apparel,2025-02-24,76100.0
+South-West,Apparel,2025-03-03,76400.0
+South-West,Apparel,2025-03-10,76700.0
+South-West,Apparel,2025-03-17,77000.0
+South-West,Apparel,2025-03-24,77300.0
+South-West,Apparel,2025-03-31,77600.0
+South-West,Apparel,2025-04-07,77800.0
+South-West,Apparel,2025-04-14,78100.0
+South-West,Apparel,2025-04-21,78400.0
+South-West,Apparel,2025-04-28,78700.0
+South-West,Apparel,2025-05-05,79000.0
+South-West,Apparel,2025-05-12,79300.0
+South-West,Apparel,2025-05-19,79600.0
+South-West,Apparel,2025-05-26,79900.0
+South-West,Apparel,2025-06-02,80200.0
+South-West,Apparel,2025-06-09,80500.0
+South-West,Apparel,2025-06-16,80800.0
+South-West,Apparel,2025-06-23,81100.0
+South-West,Apparel,2025-06-30,81400.0
+South-West,Apparel,2025-07-07,81700.0
+South-West,Apparel,2025-07-14,82000.0
+South-West,Apparel,2025-07-21,82300.0
+South-West,Apparel,2025-07-28,82600.0
+South-West,Apparel,2025-08-04,82900.0
+South-West,Apparel,2025-08-11,83200.0
+South-West,Apparel,2025-08-18,83500.0
+South-West,Apparel,2025-08-25,83800.0
+South-West,Apparel,2025-09-01,84100.0
+South-West,Apparel,2025-09-08,84400.0
+South-West,Apparel,2025-09-15,84700.0
+South-West,Apparel,2025-09-22,85000.0
+South-West,Apparel,2025-09-29,85200.0
+South-West,Apparel,2025-10-06,85500.0
+South-West,Apparel,2025-10-13,85800.0
+South-West,Apparel,2025-10-20,86100.0
+South-West,Apparel,2025-10-27,86400.0
+South-West,Apparel,2025-11-03,86700.0
+South-West,Apparel,2025-11-10,87000.0
+South-West,Apparel,2025-11-17,87300.0
+South-West,Apparel,2025-11-24,87600.0
+South-West,Apparel,2025-12-01,87900.0
+South-West,Apparel,2025-12-08,119100.0
+South-West,Apparel,2025-12-15,119500.0
+South-West,Apparel,2025-12-22,119900.0
+South-West,Apparel,2025-12-29,120300.0
+South-West,Sports & Fitness,2025-01-06,61000.0
+South-West,Sports & Fitness,2025-01-13,61200.0
+South-West,Sports & Fitness,2025-01-20,61500.0
+South-West,Sports & Fitness,2025-01-27,61700.0
+South-West,Sports & Fitness,2025-02-03,62000.0
+South-West,Sports & Fitness,2025-02-10,62200.0
+South-West,Sports & Fitness,2025-02-17,62500.0
+South-West,Sports & Fitness,2025-02-24,62700.0
+South-West,Sports & Fitness,2025-03-03,63000.0
+South-West,Sports & Fitness,2025-03-10,63200.0
+South-West,Sports & Fitness,2025-03-17,63400.0
+South-West,Sports & Fitness,2025-03-24,63700.0
+South-West,Sports & Fitness,2025-03-31,63900.0
+South-West,Sports & Fitness,2025-04-07,64200.0
+South-West,Sports & Fitness,2025-04-14,64400.0
+South-West,Sports & Fitness,2025-04-21,64700.0
+South-West,Sports & Fitness,2025-04-28,64900.0
+South-West,Sports & Fitness,2025-05-05,65100.0
+South-West,Sports & Fitness,2025-05-12,65400.0
+South-West,Sports & Fitness,2025-05-19,65600.0
+South-West,Sports & Fitness,2025-05-26,65900.0
+South-West,Sports & Fitness,2025-06-02,66100.0
+South-West,Sports & Fitness,2025-06-09,66400.0
+South-West,Sports & Fitness,2025-06-16,66600.0
+South-West,Sports & Fitness,2025-06-23,66900.0
+South-West,Sports & Fitness,2025-06-30,67100.0
+South-West,Sports & Fitness,2025-07-07,67300.0
+South-West,Sports & Fitness,2025-07-14,67600.0
+South-West,Sports & Fitness,2025-07-21,67800.0
+South-West,Sports & Fitness,2025-07-28,68100.0
+South-West,Sports & Fitness,2025-08-04,68300.0
+South-West,Sports & Fitness,2025-08-11,68600.0
+South-West,Sports & Fitness,2025-08-18,68800.0
+South-West,Sports & Fitness,2025-08-25,69100.0
+South-West,Sports & Fitness,2025-09-01,69300.0
+South-West,Sports & Fitness,2025-09-08,69500.0
+South-West,Sports & Fitness,2025-09-15,69800.0
+South-West,Sports & Fitness,2025-09-22,70000.0
+South-West,Sports & Fitness,2025-09-29,70300.0
+South-West,Sports & Fitness,2025-10-06,70500.0
+South-West,Sports & Fitness,2025-10-13,70800.0
+South-West,Sports & Fitness,2025-10-20,71000.0
+South-West,Sports & Fitness,2025-10-27,71200.0
+South-West,Sports & Fitness,2025-11-03,71500.0
+South-West,Sports & Fitness,2025-11-10,71700.0
+South-West,Sports & Fitness,2025-11-17,72000.0
+South-West,Sports & Fitness,2025-11-24,72200.0
+South-West,Sports & Fitness,2025-12-01,72500.0
+South-West,Sports & Fitness,2025-12-08,98200.0
+South-West,Sports & Fitness,2025-12-15,98500.0
+South-West,Sports & Fitness,2025-12-22,98800.0
+South-West,Sports & Fitness,2025-12-29,99100.0
+South-West,Office Supplies,2025-01-06,42000.0
+South-West,Office Supplies,2025-01-13,42200.0
+South-West,Office Supplies,2025-01-20,42300.0
+South-West,Office Supplies,2025-01-27,42500.0
+South-West,Office Supplies,2025-02-03,42700.0
+South-West,Office Supplies,2025-02-10,42800.0
+South-West,Office Supplies,2025-02-17,43000.0
+South-West,Office Supplies,2025-02-24,43200.0
+South-West,Office Supplies,2025-03-03,43300.0
+South-West,Office Supplies,2025-03-10,43500.0
+South-West,Office Supplies,2025-03-17,43700.0
+South-West,Office Supplies,2025-03-24,43800.0
+South-West,Office Supplies,2025-03-31,44000.0
+South-West,Office Supplies,2025-04-07,44200.0
+South-West,Office Supplies,2025-04-14,44400.0
+South-West,Office Supplies,2025-04-21,44500.0
+South-West,Office Supplies,2025-04-28,44700.0
+South-West,Office Supplies,2025-05-05,44900.0
+South-West,Office Supplies,2025-05-12,45000.0
+South-West,Office Supplies,2025-05-19,45200.0
+South-West,Office Supplies,2025-05-26,45400.0
+South-West,Office Supplies,2025-06-02,45500.0
+South-West,Office Supplies,2025-06-09,45700.0
+South-West,Office Supplies,2025-06-16,45900.0
+South-West,Office Supplies,2025-06-23,46000.0
+South-West,Office Supplies,2025-06-30,46200.0
+South-West,Office Supplies,2025-07-07,46400.0
+South-West,Office Supplies,2025-07-14,46500.0
+South-West,Office Supplies,2025-07-21,46700.0
+South-West,Office Supplies,2025-07-28,46900.0
+South-West,Office Supplies,2025-08-04,47000.0
+South-West,Office Supplies,2025-08-11,47200.0
+South-West,Office Supplies,2025-08-18,47400.0
+South-West,Office Supplies,2025-08-25,47500.0
+South-West,Office Supplies,2025-09-01,47700.0
+South-West,Office Supplies,2025-09-08,47900.0
+South-West,Office Supplies,2025-09-15,48000.0
+South-West,Office Supplies,2025-09-22,48200.0
+South-West,Office Supplies,2025-09-29,48400.0
+South-West,Office Supplies,2025-10-06,48600.0
+South-West,Office Supplies,2025-10-13,48700.0
+South-West,Office Supplies,2025-10-20,48900.0
+South-West,Office Supplies,2025-10-27,49100.0
+South-West,Office Supplies,2025-11-03,49200.0
+South-West,Office Supplies,2025-11-10,49400.0
+South-West,Office Supplies,2025-11-17,49600.0
+South-West,Office Supplies,2025-11-24,49700.0
+South-West,Office Supplies,2025-12-01,49900.0
+South-West,Office Supplies,2025-12-08,67600.0
+South-West,Office Supplies,2025-12-15,67800.0
+South-West,Office Supplies,2025-12-22,68000.0
+South-West,Office Supplies,2025-12-29,68300.0
